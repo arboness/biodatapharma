@@ -79,15 +79,11 @@ def datos_faltantes():
         left_on="nregistro",
     )
     df = df.rename(columns={"Precio de referencia": "precio_de_referencia"})
-        
-    mediana_pa_forma = df.groupby(["pa_base", "forma_farmaceutica_simplificada"])["precio_de_referencia"].transform("median")
-    mediana_forma = df.groupby("forma_farmaceutica_simplificada")["precio_de_referencia"].transform("median")
+    
     df['url_foto_materiales'] = df['url_foto_materiales'].fillna(PLACEHOLDER_URL)
 
 
-    df["precio_de_referencia"] = df["precio_de_referencia"].fillna(mediana_pa_forma)
-    df["precio_de_referencia"] = df["precio_de_referencia"].fillna(mediana_forma)
-    df["precio_de_referencia"] = df["precio_de_referencia"].fillna(df["precio_de_referencia"].median())
+    df["precio_de_referencia"] = df["precio_de_referencia"].fillna(df["pvp"])
 
     df.to_csv(HU5_FILE_NAME_RECONSTRUIDO, index=False)
     
