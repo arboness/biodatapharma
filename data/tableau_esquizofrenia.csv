@@ -1,0 +1,1000 @@
+﻿nregistro,nombre,principio_activo,laboratorio,formato,tipo,estado_comercial,anio_autorizacion,pvp,pvp_fiable,dosis_mg,cluster
+113823002,"ADASUVE 9,1 MG POLVO PARA INHALACION (UNIDOSIS)",Loxapina,Ferrer Farma S.A.,Inhalado,Marca,Comercializado,2016,48.61,0,9.1,0
+69796,AMISULPRIDA NORMON 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Amisulprida,Laboratorios Normon S.A.,Comprimido,Genérico,Comercializado,2008,19.94,1,100.0,0
+69797,AMISULPRIDA NORMON 200 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Amisulprida,Laboratorios Normon S.A.,Comprimido,Genérico,Comercializado,2008,39.87,1,200.0,0
+69798,AMISULPRIDA NORMON 400 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Amisulprida,Laboratorios Normon S.A.,Comprimido,Genérico,Comercializado,2008,39.87,1,400.0,3
+80788,ARIPIPRAZOL CINFA 1 MG/ML SOLUCION ORAL EFG,Aripiprazol,Laboratorios Cinfa S.A.,Solución oral,Genérico,Comercializado,2016,25.27,1,1.0,0
+79317,ARIPIPRAZOL CINFA 10 MG COMPRIMIDOS EFG,Aripiprazol,Laboratorios Cinfa S.A.,Comprimido,Genérico,Comercializado,2014,47.18,1,10.0,0
+79318,ARIPIPRAZOL CINFA 15 MG COMPRIMIDOS EFG,Aripiprazol,Laboratorios Cinfa S.A.,Comprimido,Genérico,Comercializado,2014,70.76,1,15.0,0
+89097,ARIPIPRAZOL CINFA 20 MG COMPRIMIDOS,Aripiprazol,Laboratorios Cinfa S.A.,Comprimido,Marca,Comercializado,2023,94.34,1,20.0,0
+79316,ARIPIPRAZOL CINFA 5 MG COMPRIMIDOS EFG,Aripiprazol,Laboratorios Cinfa S.A.,Comprimido,Genérico,Comercializado,2014,23.59,1,5.0,0
+79373,ARIPIPRAZOL FLAS CINFA 10 MG COMPRIMIDOS BUCODISPERSABLES EFG,Aripiprazol,Laboratorios Cinfa S.A.,Bucodispersable,Genérico,Comercializado,2014,47.18,1,10.0,0
+79374,ARIPIPRAZOL FLAS CINFA 15 MG COMPRIMIDOS BUCODISPERSABLES EFG,Aripiprazol,Laboratorios Cinfa S.A.,Bucodispersable,Genérico,Comercializado,2014,70.76,1,15.0,0
+79375,ARIPIPRAZOL FLAS CINFA 30 MG COMPRIMIDOS BUCODISPERSABLES EFG,Aripiprazol,Laboratorios Cinfa S.A.,Bucodispersable,Genérico,Comercializado,2014,141.51,1,30.0,0
+80123,ARIPIPRAZOL FLAS SANDOZ 10 MG COMPRIMIDOS BUCODISPERSABLES EFG,Aripiprazol,Sandoz Farmaceutica S.A.,Bucodispersable,Genérico,Comercializado,2015,47.18,1,10.0,0
+80124,ARIPIPRAZOL FLAS SANDOZ 15 MG COMPRIMIDOS BUCODISPERSABLES EFG,Aripiprazol,Sandoz Farmaceutica S.A.,Bucodispersable,Genérico,Comercializado,2015,70.76,1,15.0,0
+80125,ARIPIPRAZOL FLAS SANDOZ 30 MG COMPRIMIDOS BUCODISPERSABLES EFG,Aripiprazol,Sandoz Farmaceutica S.A.,Bucodispersable,Genérico,Comercializado,2015,141.51,1,30.0,0
+80195,ARIPIPRAZOL FLAS STADA 10 MG COMPRIMIDOS BUCODISPERSABLES EFG,Aripiprazol,Laboratorio Stada S.L.,Bucodispersable,Genérico,Comercializado,2015,47.18,1,10.0,0
+80196,ARIPIPRAZOL FLAS STADA 15 MG COMPRIMIDOS BUCODISPERSABLES EFG,Aripiprazol,Laboratorio Stada S.L.,Bucodispersable,Genérico,Comercializado,2015,70.76,1,15.0,0
+81775,ARIPIPRAZOL KRKA 5 mg COMPRIMIDOS EFG,Aripiprazol,Krka Farmaceutica S.L.,Comprimido,Genérico,Comercializado,2017,23.59,1,5.0,0
+80482,ARIPIPRAZOL NORMON 1 MG/ML SOLUCION ORAL EFG,Aripiprazol,Laboratorios Normon S.A.,Solución oral,Genérico,Comercializado,2015,25.27,1,1.0,0
+79980,ARIPIPRAZOL NORMON 10 MG COMPRIMIDOS BUCODISPERSABLES EFG,Aripiprazol,Laboratorios Normon S.A.,Bucodispersable,Genérico,Comercializado,2015,47.18,1,10.0,0
+79810,ARIPIPRAZOL NORMON 10 MG COMPRIMIDOS EFG,Aripiprazol,Laboratorios Normon S.A.,Comprimido,Genérico,Comercializado,2015,47.18,0,10.0,0
+79981,ARIPIPRAZOL NORMON 15 MG COMPRIMIDOS BUCODISPERSABLES EFG,Aripiprazol,Laboratorios Normon S.A.,Bucodispersable,Genérico,Comercializado,2015,70.76,1,15.0,0
+79811,ARIPIPRAZOL NORMON 15 MG COMPRIMIDOS EFG,Aripiprazol,Laboratorios Normon S.A.,Comprimido,Genérico,Comercializado,2015,47.18,0,15.0,0
+89144,ARIPIPRAZOL NORMON 20 MG COMPRIMIDOS,Aripiprazol,Laboratorios Normon S.A.,Comprimido,Marca,Comercializado,2023,94.34,1,20.0,0
+89358,ARIPIPRAZOL NORMON 30 MG COMPRIMIDOS BUCODISPERSABLES EFG,Aripiprazol,Laboratorios Normon S.A.,Bucodispersable,Genérico,Comercializado,2024,141.51,1,30.0,0
+84568,ARIPIPRAZOL NORMON 30 MG COMPRIMIDOS EFG,Aripiprazol,Laboratorios Normon S.A.,Comprimido,Genérico,Comercializado,2019,141.51,1,30.0,0
+79809,ARIPIPRAZOL NORMON 5 MG COMPRIMIDOS EFG,Aripiprazol,Laboratorios Normon S.A.,Comprimido,Genérico,Comercializado,2015,47.18,0,5.0,0
+1151029018,ARIPIPRAZOL SANDOZ 10 MG COMPRIMIDOS EFG,Aripiprazol,Sandoz Farmaceutica S.A.,Comprimido,Genérico,Comercializado,2018,47.18,1,10.0,0
+1151029032,ARIPIPRAZOL SANDOZ 15 MG COMPRIMIDOS EFG,Aripiprazol,Sandoz Farmaceutica S.A.,Comprimido,Genérico,Comercializado,2018,70.76,1,15.0,0
+1151029051,ARIPIPRAZOL SANDOZ 30 MG COMPRIMIDOS EFG,Aripiprazol,Sandoz Farmaceutica S.A.,Comprimido,Genérico,Comercializado,2018,141.51,1,30.0,0
+1151029004,ARIPIPRAZOL SANDOZ 5 MG COMPRIMIDOS EFG,Aripiprazol,Sandoz Farmaceutica S.A.,Comprimido,Genérico,Comercializado,2018,23.59,1,5.0,0
+80492,ARIPIPRAZOL STADA 10 MG COMPRIMIDOS EFG,Aripiprazol,Laboratorio Stada S.L.,Comprimido,Genérico,Comercializado,2015,47.18,1,10.0,0
+80493,ARIPIPRAZOL STADA 15 MG COMPRIMIDOS EFG,Aripiprazol,Laboratorio Stada S.L.,Comprimido,Genérico,Comercializado,2015,70.76,1,15.0,0
+80494,ARIPIPRAZOL STADA 30 MG COMPRIMIDOS EFG,Aripiprazol,Laboratorio Stada S.L.,Comprimido,Genérico,Comercializado,2015,141.51,1,30.0,0
+80491,ARIPIPRAZOL STADA 5 MG COMPRIMIDOS EFG,Aripiprazol,Laboratorio Stada S.L.,Comprimido,Genérico,Comercializado,2015,23.59,1,5.0,0
+79763,ARIPIPRAZOL TARBIS 10 MG COMPRIMIDOS EFG,Aripiprazol,Tarbis Farma S.L.,Comprimido,Genérico,Autorizado sin lanzar,2015,47.18,1,10.0,0
+79766,ARIPIPRAZOL TARBIS 5 MG COMPRIMIDOS EFG,Aripiprazol,Tarbis Farma S.L.,Comprimido,Genérico,Autorizado sin lanzar,2015,23.59,1,5.0,0
+79919,ARIPIPRAZOL TECNIGEN 10 MG COMPRIMIDOS EFG,Aripiprazol,Tecnimede España Industria Farmaceutica S.A.,Comprimido,Genérico,Comercializado,2015,47.18,1,10.0,0
+79920,ARIPIPRAZOL TECNIGEN 15 MG COMPRIMIDOS EFG,Aripiprazol,Tecnimede España Industria Farmaceutica S.A.,Comprimido,Genérico,Comercializado,2015,70.76,1,15.0,0
+79918,ARIPIPRAZOL TECNIGEN 5 MG COMPRIMIDOS EFG,Aripiprazol,Tecnimede España Industria Farmaceutica S.A.,Comprimido,Genérico,Comercializado,2015,23.59,1,5.0,0
+88019,CLOZAPINA STADA 100 MG COMPRIMIDOS EFG,Clozapina,Laboratorio Stada S.L.,Comprimido,Genérico,Comercializado,2022,14.17,1,100.0,1
+88020,CLOZAPINA STADA 200 MG COMPRIMIDOS,Clozapina,Laboratorio Stada S.L.,Comprimido,Marca,Comercializado,2022,28.35,1,200.0,1
+88017,CLOZAPINA STADA 25 MG COMPRIMIDOS EFG,Clozapina,Laboratorio Stada S.L.,Comprimido,Genérico,Comercializado,2022,3.54,1,25.0,1
+107395041,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Paliperidona,Janssen Cilag S.A.,Liberación modificada,Marca,Comercializado,2018,27.58,1,3.0,2
+107395045,INVEGA 6 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Paliperidona,Janssen Cilag S.A.,Liberación modificada,Marca,Comercializado,2018,55.17,1,6.0,2
+107395049,INVEGA 9 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Paliperidona,Janssen Cilag S.A.,Liberación modificada,Marca,Comercializado,2018,82.75,1,9.0,2
+89405,"LURASIDONA TECNIGEN 18,5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",Lurasidona,Tecnimede España Industria Farmaceutica S.A.,Comprimido,Genérico,Comercializado,2024,9.46,1,18.5,0
+89407,LURASIDONA TECNIGEN 37 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Lurasidona,Tecnimede España Industria Farmaceutica S.A.,Comprimido,Genérico,Comercializado,2024,18.92,1,37.0,0
+89408,LURASIDONA TECNIGEN 74 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Lurasidona,Tecnimede España Industria Farmaceutica S.A.,Comprimido,Genérico,Comercializado,2024,37.84,1,74.0,0
+83968,NEMEA 100 MG COMPRIMIDOS BUCODISPERSABLES EFG,Clozapina,Adamed Laboratorios S.L.U.,Bucodispersable,Genérico,Comercializado,2019,14.17,1,100.0,1
+71566,NEMEA 100 mg COMPRIMIDOS EFG,Clozapina,Adamed Laboratorios S.L.U.,Comprimido,Genérico,Comercializado,2010,14.17,1,100.0,1
+75901,NEMEA 200 MG COMPRIMIDOS,Clozapina,Adamed Laboratorios S.L.U.,Comprimido,Marca,Comercializado,2012,28.35,1,200.0,1
+83969,NEMEA 200 MG COMPRIMIDOS BUCODISPERSABLES,Clozapina,Adamed Laboratorios S.L.U.,Bucodispersable,Marca,Comercializado,2019,28.35,1,200.0,1
+83970,NEMEA 25 MG COMPRIMIDOS BUCODISPERSABLES EFG,Clozapina,Adamed Laboratorios S.L.U.,Bucodispersable,Genérico,Comercializado,2019,3.54,1,25.0,1
+71546,NEMEA 25 mg COMPRIMIDOS EFG,Clozapina,Adamed Laboratorios S.L.U.,Comprimido,Genérico,Comercializado,2010,3.54,1,25.0,1
+85116,OLANZAPINA CINFA 10 MG CAPSULAS DURAS EFG,Olanzapina,Laboratorios Cinfa S.A.,Cápsula,Genérico,Comercializado,2020,52.89,1,10.0,0
+68830,OLANZAPINA CINFA 10 mg COMPRIMIDOS EFG,Olanzapina,Laboratorios Cinfa S.A.,Comprimido,Genérico,Comercializado,2007,26.44,0,10.0,0
+85117,OLANZAPINA CINFA 15 MG CAPSULAS DURAS EFG,Olanzapina,Laboratorios Cinfa S.A.,Cápsula,Genérico,Comercializado,2020,79.33,1,15.0,0
+85118,OLANZAPINA CINFA 20 MG CAPSULAS DURAS EFG,Olanzapina,Laboratorios Cinfa S.A.,Cápsula,Genérico,Comercializado,2020,105.78,1,20.0,0
+85119,"OLANZAPINA CINFA 2,5 MG CAPSULAS DURAS EFG",Olanzapina,Laboratorios Cinfa S.A.,Cápsula,Genérico,Comercializado,2020,13.22,1,2.5,0
+68823,"OLANZAPINA CINFA 2,5 mg COMPRIMIDOS EFG",Olanzapina,Laboratorios Cinfa S.A.,Comprimido,Genérico,Comercializado,2007,26.44,0,2.5,0
+85120,OLANZAPINA CINFA 5 MG CAPSULAS DURAS EFG,Olanzapina,Laboratorios Cinfa S.A.,Cápsula,Genérico,Comercializado,2020,26.44,1,5.0,0
+68828,OLANZAPINA CINFA 5 mg COMPRIMIDOS EFG,Olanzapina,Laboratorios Cinfa S.A.,Comprimido,Genérico,Comercializado,2007,26.44,0,5.0,0
+85154,OLANZAPINA CINFA 7.5 MG CAPSULAS DURAS EFG,Olanzapina,Laboratorios Cinfa S.A.,Cápsula,Genérico,Comercializado,2020,79.33,1,7.5,0
+68829,"OLANZAPINA CINFA 7,5 mg COMPRIMIDOS EFG",Olanzapina,Laboratorios Cinfa S.A.,Comprimido,Genérico,Comercializado,2007,26.44,0,7.5,0
+73689,OLANZAPINA FLAS CINFA 10 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Laboratorios Cinfa S.A.,Bucodispersable,Genérico,Comercializado,2011,52.89,1,10.0,0
+75236,OLANZAPINA FLAS CINFA 15 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Laboratorios Cinfa S.A.,Bucodispersable,Genérico,Comercializado,2012,79.33,1,15.0,0
+75237,OLANZAPINA FLAS CINFA 20 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Laboratorios Cinfa S.A.,Bucodispersable,Genérico,Comercializado,2012,105.78,1,20.0,0
+73686,OLANZAPINA FLAS CINFA 5 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Laboratorios Cinfa S.A.,Bucodispersable,Genérico,Comercializado,2011,26.44,1,5.0,0
+72736,OLANZAPINA FLAS STADA 10 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Laboratorio Stada S.L.,Bucodispersable,Genérico,Comercializado,2011,52.89,0,10.0,0
+72735,OLANZAPINA FLAS STADA 5 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Laboratorio Stada S.L.,Bucodispersable,Genérico,Comercializado,2011,52.89,0,5.0,0
+73600,OLANZAPINA NORMON 10 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Laboratorios Normon S.A.,Bucodispersable,Genérico,Comercializado,2011,52.89,1,10.0,0
+68838,OLANZAPINA NORMON 10 mg COMPRIMIDOS EFG,Olanzapina,Laboratorios Normon S.A.,Comprimido,Genérico,Comercializado,2007,52.89,1,10.0,0
+77433,OLANZAPINA NORMON 15 MG COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Laboratorios Normon S.A.,Bucodispersable,Genérico,Comercializado,2013,79.33,1,15.0,0
+77420,OLANZAPINA NORMON 20 MG COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Laboratorios Normon S.A.,Bucodispersable,Genérico,Comercializado,2013,105.78,1,20.0,0
+68835,"OLANZAPINA NORMON 2,5 mg COMPRIMIDOS EFG",Olanzapina,Laboratorios Normon S.A.,Comprimido,Genérico,Comercializado,2007,13.22,1,2.5,0
+73599,OLANZAPINA NORMON 5 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Laboratorios Normon S.A.,Bucodispersable,Genérico,Comercializado,2011,26.44,1,5.0,0
+68836,OLANZAPINA NORMON 5 mg COMPRIMIDOS EFG,Olanzapina,Laboratorios Normon S.A.,Comprimido,Genérico,Comercializado,2007,26.44,1,5.0,0
+68837,"OLANZAPINA NORMON 7,5 mg COMPRIMIDOS EFG",Olanzapina,Laboratorios Normon S.A.,Comprimido,Genérico,Comercializado,2007,79.33,1,7.5,0
+73620,OLANZAPINA SANDOZ 10 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Sandoz Farmaceutica S.A.,Bucodispersable,Genérico,Comercializado,2011,52.89,1,10.0,0
+71754,OLANZAPINA SANDOZ 10 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Olanzapina,Sandoz Farmaceutica S.A.,Comprimido,Genérico,Comercializado,2010,52.89,1,10.0,0
+71750,"OLANZAPINA SANDOZ 2,5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",Olanzapina,Sandoz Farmaceutica S.A.,Comprimido,Genérico,Comercializado,2010,13.22,1,2.5,0
+73621,OLANZAPINA SANDOZ 5 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Sandoz Farmaceutica S.A.,Bucodispersable,Genérico,Comercializado,2011,26.44,1,5.0,0
+71751,OLANZAPINA SANDOZ 5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Olanzapina,Sandoz Farmaceutica S.A.,Comprimido,Genérico,Comercializado,2010,26.44,1,5.0,0
+71753,"OLANZAPINA SANDOZ 7,5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",Olanzapina,Sandoz Farmaceutica S.A.,Comprimido,Genérico,Comercializado,2010,79.33,1,7.5,0
+68758,OLANZAPINA STADA 10 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Olanzapina,Laboratorio Stada S.L.,Comprimido,Genérico,Comercializado,2007,52.89,1,10.0,0
+68755,"OLANZAPINA STADA 2,5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",Olanzapina,Laboratorio Stada S.L.,Comprimido,Genérico,Comercializado,2007,13.22,1,2.5,0
+68756,OLANZAPINA STADA 5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Olanzapina,Laboratorio Stada S.L.,Comprimido,Genérico,Comercializado,2007,26.44,1,5.0,0
+68757,"OLANZAPINA STADA 7,5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",Olanzapina,Laboratorio Stada S.L.,Comprimido,Genérico,Comercializado,2007,79.33,1,7.5,0
+71144,OLANZAPINA TECNIGEN 10 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Olanzapina,Tecnimede España Industria Farmaceutica S.A.,Comprimido,Genérico,Comercializado,2009,52.89,1,10.0,0
+71142,OLANZAPINA TECNIGEN 5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Olanzapina,Tecnimede España Industria Farmaceutica S.A.,Comprimido,Genérico,Comercializado,2009,26.44,1,5.0,0
+109592004,OLAZAX DISPERZI 15 MG COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Glenmark Farmaceutica S.L.U,Bucodispersable,Genérico,Comercializado,2016,79.33,1,15.0,0
+109597003,OLAZAX 10 MG COMPRIMIDOS EFG,Olanzapina,Glenmark Farmaceutica S.L.U,Comprimido,Genérico,Comercializado,2016,105.78,1,10.0,0
+109597001,OLAZAX 5 MG COMPRIMIDOS EFG,Olanzapina,Glenmark Farmaceutica S.L.U,Comprimido,Genérico,Comercializado,2016,26.44,0,5.0,0
+109597002,"OLAZAX 7,5 MG COMPRIMIDOS EFG",Olanzapina,Glenmark Farmaceutica S.L.U,Comprimido,Genérico,Comercializado,2016,79.33,1,7.5,0
+85826,PALIPERIDONA CINFA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Paliperidona,Laboratorios Cinfa S.A.,Liberación modificada,Genérico,Comercializado,2021,27.58,1,3.0,2
+85827,PALIPERIDONA CINFA 6 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Paliperidona,Laboratorios Cinfa S.A.,Liberación modificada,Genérico,Comercializado,2021,55.17,1,6.0,2
+85828,PALIPERIDONA CINFA 9 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Paliperidona,Laboratorios Cinfa S.A.,Liberación modificada,Genérico,Comercializado,2021,82.75,1,9.0,2
+83266,PALIPERIDONA SANDOZ 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Paliperidona,Sandoz Farmaceutica S.A.,Liberación modificada,Genérico,Comercializado,2018,27.58,1,3.0,2
+83267,PALIPERIDONA SANDOZ 6 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Paliperidona,Sandoz Farmaceutica S.A.,Liberación modificada,Genérico,Comercializado,2018,55.17,1,6.0,2
+83268,PALIPERIDONA SANDOZ 9 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Paliperidona,Sandoz Farmaceutica S.A.,Liberación modificada,Genérico,Comercializado,2018,82.75,1,9.0,2
+89540,PALIPERIDONA STADA 100 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG,Paliperidona,Laboratorio Stada S.L.,Inyectable,Genérico,Comercializado,2024,187.29,1,100.0,2
+89541,PALIPERIDONA STADA 150 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG,Paliperidona,Laboratorio Stada S.L.,Inyectable,Genérico,Comercializado,2024,262.27,1,150.0,2
+89538,PALIPERIDONA STADA 50 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG,Paliperidona,Laboratorio Stada S.L.,Inyectable,Genérico,Comercializado,2024,104.73,1,50.0,2
+89539,PALIPERIDONA STADA 75 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG,Paliperidona,Laboratorio Stada S.L.,Inyectable,Genérico,Comercializado,2024,152.41,1,75.0,2
+84518,QUDIX PROLONG 150 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Adamed Laboratorios S.L.U.,Liberación modificada,Genérico,Comercializado,2019,48.61,1,150.0,1
+84519,QUDIX PROLONG 200 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Adamed Laboratorios S.L.U.,Liberación modificada,Genérico,Comercializado,2019,64.82,1,200.0,3
+84520,QUDIX PROLONG 300 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Adamed Laboratorios S.L.U.,Liberación modificada,Genérico,Comercializado,2019,97.22,1,300.0,3
+84521,QUDIX PROLONG 400 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Adamed Laboratorios S.L.U.,Liberación modificada,Genérico,Comercializado,2019,129.63,1,400.0,3
+84522,QUDIX PROLONG 50 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Adamed Laboratorios S.L.U.,Liberación modificada,Genérico,Comercializado,2019,64.82,0,50.0,1
+70169,QUDIX 100 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Adamed Laboratorios S.L.U.,Comprimido,Genérico,Comercializado,2008,32.41,1,100.0,1
+70170,QUDIX 200 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Adamed Laboratorios S.L.U.,Comprimido,Genérico,Comercializado,2008,64.82,1,200.0,1
+70168,QUDIX 25 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Adamed Laboratorios S.L.U.,Comprimido,Genérico,Comercializado,2008,48.61,0,25.0,1
+70171,QUDIX 300 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Adamed Laboratorios S.L.U.,Comprimido,Genérico,Comercializado,2008,97.22,1,300.0,3
+88405,QUDIX 50 MG COMPRIMIDOS RECUBIERTOS CON PELICULA,Quetiapina,Adamed Laboratorios S.L.U.,Comprimido,Marca,Comercializado,2022,16.2,1,50.0,1
+72882,QUETIAPINA CINFA 100 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Laboratorios Cinfa S.A.,Comprimido,Genérico,Comercializado,2010,48.61,0,100.0,1
+81154,QUETIAPINA CINFA 150 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Laboratorios Cinfa S.A.,Liberación modificada,Genérico,Comercializado,2016,48.61,1,150.0,1
+72883,QUETIAPINA CINFA 200 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Laboratorios Cinfa S.A.,Comprimido,Genérico,Comercializado,2010,48.61,0,200.0,1
+72881,QUETIAPINA CINFA 25 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Laboratorios Cinfa S.A.,Comprimido,Genérico,Comercializado,2010,48.61,0,25.0,1
+75502,QUETIAPINA CINFA 300 mg COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Laboratorios Cinfa S.A.,Liberación modificada,Genérico,Comercializado,2012,97.22,1,300.0,3
+72880,QUETIAPINA CINFA 300 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Laboratorios Cinfa S.A.,Comprimido,Genérico,Comercializado,2010,48.61,0,300.0,3
+75503,QUETIAPINA CINFA 400 mg COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Laboratorios Cinfa S.A.,Liberación modificada,Genérico,Comercializado,2012,129.63,1,400.0,3
+75500,QUETIAPINA CINFA 50 mg COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Laboratorios Cinfa S.A.,Liberación modificada,Genérico,Comercializado,2012,64.82,0,50.0,1
+86669,QUETIAPINA CINFA 50 MG COMPRIMIDOS RECUBIERTOS CON PELICULA,Quetiapina,Laboratorios Cinfa S.A.,Comprimido,Marca,Comercializado,2022,16.2,1,50.0,1
+71554,QUETIAPINA NORMON 100 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Laboratorios Normon S.A.,Comprimido,Genérico,Comercializado,2009,48.61,0,100.0,1
+81875,QUETIAPINA NORMON 150 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Laboratorios Normon S.A.,Liberación modificada,Genérico,Comercializado,2017,48.61,1,150.0,1
+76833,QUETIAPINA NORMON 200 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Laboratorios Normon S.A.,Liberación modificada,Genérico,Comercializado,2012,64.82,1,200.0,3
+71556,QUETIAPINA NORMON 200 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Laboratorios Normon S.A.,Comprimido,Genérico,Comercializado,2009,48.61,0,200.0,1
+71553,QUETIAPINA NORMON 25 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Laboratorios Normon S.A.,Comprimido,Genérico,Comercializado,2009,48.61,0,25.0,1
+76839,QUETIAPINA NORMON 300 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Laboratorios Normon S.A.,Liberación modificada,Genérico,Comercializado,2012,97.22,1,300.0,3
+71557,QUETIAPINA NORMON 300 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Laboratorios Normon S.A.,Comprimido,Genérico,Comercializado,2009,48.61,0,300.0,3
+76842,QUETIAPINA NORMON 400 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Laboratorios Normon S.A.,Liberación modificada,Genérico,Comercializado,2012,129.63,1,400.0,3
+91298,QUETIAPINA NORMON 400 MG COMPRIMIDOS RECUBIERTOS CON PELICULA,Quetiapina,Laboratorios Normon S.A.,Comprimido,Marca,Comercializado,2026,129.63,1,400.0,3
+78145,QUETIAPINA NORMON 50 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Laboratorios Normon S.A.,Liberación modificada,Genérico,Comercializado,2013,64.82,0,50.0,1
+78721,QUETIAPINA SANDOZ FARMACEUTICA 150 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Sandoz Farmaceutica S.A.,Liberación modificada,Genérico,Autorizado sin lanzar,2014,48.61,1,150.0,1
+78722,QUETIAPINA SANDOZ FARMACEUTICA 200 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Sandoz Farmaceutica S.A.,Liberación modificada,Genérico,Autorizado sin lanzar,2014,64.82,1,200.0,3
+70182,QUETIAPINA SANDOZ FARMACEUTICA 200 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Sandoz Farmaceutica S.A.,Comprimido,Genérico,Comercializado,2008,48.61,0,200.0,1
+70180,QUETIAPINA SANDOZ FARMACEUTICA 25 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Sandoz Farmaceutica S.A.,Comprimido,Genérico,Comercializado,2008,48.61,0,25.0,1
+78723,QUETIAPINA SANDOZ FARMACEUTICA 300 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Sandoz Farmaceutica S.A.,Liberación modificada,Genérico,Autorizado sin lanzar,2014,97.22,1,300.0,3
+70183,QUETIAPINA SANDOZ FARMACEUTICA 300 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Sandoz Farmaceutica S.A.,Comprimido,Genérico,Comercializado,2008,48.61,0,300.0,3
+78716,QUETIAPINA SANDOZ FARMACEUTICA 400 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Sandoz Farmaceutica S.A.,Liberación modificada,Genérico,Autorizado sin lanzar,2014,129.63,1,400.0,3
+78724,QUETIAPINA SANDOZ FARMACEUTICA 50 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Sandoz Farmaceutica S.A.,Liberación modificada,Genérico,Autorizado sin lanzar,2014,16.2,1,50.0,1
+70198,QUETIAPINA STADA 100 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Laboratorio Stada S.L.,Comprimido,Genérico,Comercializado,2008,48.61,0,100.0,1
+79677,QUETIAPINA STADA 150 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Laboratorio Stada S.L.,Liberación modificada,Genérico,Comercializado,2015,48.61,1,150.0,1
+79679,QUETIAPINA STADA 200 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Laboratorio Stada S.L.,Liberación modificada,Genérico,Comercializado,2015,64.82,1,200.0,3
+70201,QUETIAPINA STADA 200 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Laboratorio Stada S.L.,Comprimido,Genérico,Comercializado,2008,48.61,0,200.0,1
+70196,QUETIAPINA STADA 25 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Laboratorio Stada S.L.,Comprimido,Genérico,Comercializado,2008,48.61,0,25.0,1
+79680,QUETIAPINA STADA 300 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Laboratorio Stada S.L.,Liberación modificada,Genérico,Comercializado,2015,97.22,1,300.0,3
+70202,QUETIAPINA STADA 300 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Laboratorio Stada S.L.,Comprimido,Genérico,Comercializado,2008,48.61,0,300.0,3
+79678,QUETIAPINA STADA 400 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Laboratorio Stada S.L.,Liberación modificada,Genérico,Comercializado,2015,129.63,1,400.0,3
+79681,QUETIAPINA STADA 50 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Laboratorio Stada S.L.,Liberación modificada,Genérico,Comercializado,2015,16.2,1,50.0,1
+86112,QUETIAPINA STADA 50 MG COMPRIMIDOS RECUBIERTOS CON PELICULA,Quetiapina,Laboratorio Stada S.L.,Comprimido,Marca,Comercializado,2021,48.61,0,50.0,1
+69806,QUETIAPINA TECNIGEN 100 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Tecnimede España Industria Farmaceutica S.A.,Comprimido,Genérico,Comercializado,2008,32.41,1,115.13,1
+69807,QUETIAPINA TECNIGEN 200 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Tecnimede España Industria Farmaceutica S.A.,Comprimido,Genérico,Comercializado,2008,64.82,1,230.26,1
+69805,QUETIAPINA TECNIGEN 25 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Tecnimede España Industria Farmaceutica S.A.,Comprimido,Genérico,Comercializado,2008,48.61,0,28.783,1
+69808,QUETIAPINA TECNIGEN 300 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Tecnimede España Industria Farmaceutica S.A.,Comprimido,Genérico,Comercializado,2008,97.22,1,345.39,3
+86638,QUETIAPINA TECNIGEN 50 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Tecnimede España Industria Farmaceutica S.A.,Liberación modificada,Genérico,Comercializado,2022,16.2,1,50.0,1
+69650,QUETIAPINA VIATRIS 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Viatris Pharmaceuticals S.L.,Comprimido,Genérico,Comercializado,2008,32.41,1,100.0,1
+69652,QUETIAPINA VIATRIS 200 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Viatris Pharmaceuticals S.L.,Comprimido,Genérico,Comercializado,2008,64.82,1,200.0,1
+69649,QUETIAPINA VIATRIS 25 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Viatris Pharmaceuticals S.L.,Comprimido,Genérico,Comercializado,2008,2.5,1,25.0,1
+69653,QUETIAPINA VIATRIS 300 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Viatris Pharmaceuticals S.L.,Comprimido,Genérico,Comercializado,2008,97.22,1,300.0,3
+79160,QUETIAPINA VIATRIS 50 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Viatris Pharmaceuticals S.L.,Liberación modificada,Genérico,Comercializado,2015,16.2,1,50.0,1
+65213,RISPERDAL CONSTA 25 mg POLVO Y DISOLVENTE PARA SUSPENSION DE LIBERACION PROLONGADA PARA INYECCION INTRAMUSCULAR,Risperidona,Janssen Cilag S.A.,Inyectable,Marca,Comercializado,2003,69.14,1,25.0,2
+65215,"RISPERDAL CONSTA, 37,5 mg POLVO Y DISOLVENTE PARA SUSPENSION DE LIBERACION PROLONGADA PARA INYECCION INTRAMUSCULAR",Risperidona,Janssen Cilag S.A.,Inyectable,Marca,Comercializado,2003,103.7,1,37.5,2
+65214,RISPERDAL CONSTA 50 mg POLVO Y DISOLVENTE PARA SUSPENSION DE LIBERACION PROLONGADA PARA INYECCION INTRAMUSCULAR,Risperidona,Janssen Cilag S.A.,Inyectable,Marca,Comercializado,2003,138.27,1,50.0,2
+60336,RISPERDAL 1 mg COMPRIMIDOS RECUBIERTOS CON PELICULA,Risperidona,Janssen Cilag S.A.,Comprimido,Marca,Comercializado,1994,8.2,0,1.0,0
+62096,RISPERDAL 1 mg/ ml SOLUCION ORAL,Risperidona,Janssen Cilag S.A.,Solución oral,Marca,Comercializado,1998,13.66,1,1.0,0
+60335,RISPERDAL 3 mg COMPRIMIDOS RECUBIERTOS CON PELICULA,Risperidona,Janssen Cilag S.A.,Comprimido,Marca,Comercializado,1994,8.2,1,3.0,0
+62803,RISPERDAL 6 mg COMPRIMIDOS RECUBIERTOS CON PELICULA,Risperidona,Janssen Cilag S.A.,Comprimido,Marca,Comercializado,1999,8.2,0,6.0,0
+66929,RISPERIDONA CINFA 1 mg COMPRIMIDOS EFG,Risperidona,Laboratorios Cinfa S.A.,Comprimido,Genérico,Revocado,2005,2.73,1,1.0,0
+70047,RISPERIDONA CINFA 1 mg/ml SOLUCION ORAL EFG,Risperidona,Laboratorios Cinfa S.A.,Solución oral,Genérico,Comercializado,2008,13.66,1,1.0,0
+66930,RISPERIDONA CINFA 3 mg COMPRIMIDOS EFG,Risperidona,Laboratorios Cinfa S.A.,Comprimido,Genérico,Revocado,2005,8.2,1,3.0,0
+66931,RISPERIDONA CINFA 6 mg COMPRIMIDOS EFG,Risperidona,Laboratorios Cinfa S.A.,Comprimido,Genérico,Revocado,2005,24.59,1,6.0,0
+66804,"RISPERIDONA CINFAMED 0,5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA",Risperidona,Laboratorios Cinfa S.A.,Comprimido,Marca,Comercializado,2005,2.5,1,0.5,0
+66777,RISPERIDONA CINFAMED 1 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Laboratorios Cinfa S.A.,Comprimido,Genérico,Comercializado,2005,2.73,1,1.0,0
+66805,RISPERIDONA CINFAMED 2 MG COMPRIMIDOS RECUBIERTOS CON PELICULA,Risperidona,Laboratorios Cinfa S.A.,Comprimido,Marca,Comercializado,2005,5.46,1,2.0,0
+66776,RISPERIDONA CINFAMED 3 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Laboratorios Cinfa S.A.,Comprimido,Genérico,Comercializado,2005,8.2,1,3.0,0
+66806,RISPERIDONA CINFAMED 4 MG COMPRIMIDOS RECUBIERTOS CON PELICULA,Risperidona,Laboratorios Cinfa S.A.,Comprimido,Marca,Comercializado,2005,15.3,1,4.0,0
+66775,RISPERIDONA CINFAMED 6 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Laboratorios Cinfa S.A.,Comprimido,Genérico,Comercializado,2005,24.59,1,6.0,0
+67315,RISPERIDONA NORMON 1 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Laboratorios Normon S.A.,Comprimido,Genérico,Comercializado,2005,2.73,1,1.0,0
+69076,RISPERIDONA NORMON 1 mg/ml SOLUCION ORAL EFG,Risperidona,Laboratorios Normon S.A.,Solución oral,Genérico,Comercializado,2007,13.66,1,1.0,0
+67316,RISPERIDONA NORMON 3 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Laboratorios Normon S.A.,Comprimido,Genérico,Comercializado,2005,8.2,1,3.0,0
+67317,RISPERIDONA NORMON 6 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Laboratorios Normon S.A.,Comprimido,Genérico,Comercializado,2005,24.59,1,6.0,0
+66738,RISPERIDONA SANDOZ 1 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Sandoz Farmaceutica S.A.,Comprimido,Genérico,Comercializado,2005,8.2,0,1.0,0
+66739,RISPERIDONA SANDOZ 3 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Sandoz Farmaceutica S.A.,Comprimido,Genérico,Comercializado,2005,8.2,0,3.0,0
+66737,RISPERIDONA SANDOZ 6 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Sandoz Farmaceutica S.A.,Comprimido,Genérico,Comercializado,2005,8.2,0,6.0,0
+67484,"RISPERIDONA STADA 0,5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA",Risperidona,Laboratorio Stada S.L.,Comprimido,Genérico,Comercializado,2006,8.2,0,0.5,0
+66582,RISPERIDONA STADA 1 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Laboratorio Stada S.L.,Comprimido,Genérico,Comercializado,2005,2.73,1,1.0,0
+68798,RISPERIDONA STADA 1 mg/ml SOLUCION ORAL EFG,Risperidona,Laboratorio Stada S.L.,Solución oral,Genérico,Comercializado,2007,13.66,1,1.0,0
+66583,RISPERIDONA STADA 3 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Laboratorio Stada S.L.,Comprimido,Genérico,Comercializado,2005,8.2,0,3.0,0
+66584,RISPERIDONA STADA 6 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Laboratorio Stada S.L.,Comprimido,Genérico,Comercializado,2005,8.2,0,6.0,0
+81064,TRACTIVA 10 mg COMPRIMIDOS EFG,Aripiprazol,Exeltis Healthcare S.L.,Comprimido,Genérico,Comercializado,2016,47.18,1,10.0,0
+81065,TRACTIVA 15 mg COMPRIMIDOS EFG,Aripiprazol,Exeltis Healthcare S.L.,Comprimido,Genérico,Comercializado,2016,70.76,1,15.0,0
+81063,TRACTIVA 5 mg COMPRIMIDOS EFG,Aripiprazol,Exeltis Healthcare S.L.,Comprimido,Genérico,Comercializado,2016,23.59,1,5.0,0
+114971007,TREVICTA 175 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA,Paliperidona,Janssen Cilag S.A.,Inyectable,Marca,Comercializado,2016,299.67,1,175.0,2
+114971008,TREVICTA 263 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA,Paliperidona,Janssen Cilag S.A.,Inyectable,Marca,Comercializado,2016,423.73,1,263.0,2
+114971009,TREVICTA 350 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA,Paliperidona,Janssen Cilag S.A.,Inyectable,Marca,Comercializado,2016,546.37,1,350.0,4
+114971010,TREVICTA 525 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA,Paliperidona,Janssen Cilag S.A.,Inyectable,Marca,Comercializado,2016,798.29,1,525.0,4
+11672004,XEPLION 100 mg SUSPENSION INYECTABLE DE LIBERACION PROLONGADA,Paliperidona,Janssen Cilag S.A.,Inyectable,Marca,Comercializado,2011,187.29,1,100.0,2
+11672005,XEPLION 150 mg SUSPENSION INYECTABLE DE LIBERACION PROLONGADA,Paliperidona,Janssen Cilag S.A.,Inyectable,Marca,Comercializado,2011,262.27,1,100.0,2
+11672002,XEPLION 50 mg SUSPENSION INYECTABLE DE LIBERACION PROLONGADA,Paliperidona,Janssen Cilag S.A.,Inyectable,Marca,Comercializado,2011,104.73,1,50.0,2
+11672003,XEPLION 75 mg SUSPENSION INYECTABLE DE LIBERACION PROLONGADA,Paliperidona,Janssen Cilag S.A.,Inyectable,Marca,Comercializado,2011,152.41,1,75.0,2
+79367,XERANA 10 MG COMPRIMIDOS EFG,Aripiprazol,Laboratorio Stada S.L.,Comprimido,Genérico,Revocado,2014,47.89,1,10.0,0
+79366,XERANA 5 MG COMPRIMIDOS EFG,Aripiprazol,Laboratorio Stada S.L.,Comprimido,Genérico,Revocado,2014,23.95,1,5.0,0
+80958,ZIPRASIDONA CINFA 20 MG CAPSULAS DURAS EFG,Ziprasidona,Laboratorios Cinfa S.A.,Cápsula,Genérico,Comercializado,2016,32.83,1,20.0,0
+80959,ZIPRASIDONA CINFA 40 MG CAPSULAS DURAS EFG,Ziprasidona,Laboratorios Cinfa S.A.,Cápsula,Genérico,Comercializado,2016,98.49,0,40.0,0
+80960,ZIPRASIDONA CINFA 60 MG CAPSULAS DURAS EFG,Ziprasidona,Laboratorios Cinfa S.A.,Cápsula,Genérico,Comercializado,2016,98.49,1,60.0,0
+80957,ZIPRASIDONA CINFA 80 MG CAPSULAS DURAS EFG,Ziprasidona,Laboratorios Cinfa S.A.,Cápsula,Genérico,Comercializado,2016,131.32,1,80.0,0
+76530,ZIPRASIDONA SANDOZ 20 MG CAPSULAS DURAS EFG,Ziprasidona,Sandoz Farmaceutica S.A.,Cápsula,Genérico,Comercializado,2012,32.83,1,20.0,0
+76531,ZIPRASIDONA SANDOZ 40 MG CAPSULAS DURAS EFG,Ziprasidona,Sandoz Farmaceutica S.A.,Cápsula,Genérico,Comercializado,2012,98.49,0,40.0,0
+76543,ZIPRASIDONA SANDOZ 60 MG CAPSULAS DURAS EFG,Ziprasidona,Sandoz Farmaceutica S.A.,Cápsula,Genérico,Comercializado,2012,98.49,1,60.0,0
+75686,ZIPRASIDONA STADA 20 mg CAPSULAS DURAS EFG,Ziprasidona,Laboratorio Stada S.L.,Cápsula,Genérico,Comercializado,2012,32.83,1,20.0,0
+75683,ZIPRASIDONA STADA 40 mg CAPSULAS DURAS EFG,Ziprasidona,Laboratorio Stada S.L.,Cápsula,Genérico,Comercializado,2012,98.49,0,40.0,0
+75687,ZIPRASIDONA STADA 60 mg CAPSULAS DURAS EFG,Ziprasidona,Laboratorio Stada S.L.,Cápsula,Genérico,Comercializado,2012,98.49,1,60.0,0
+75692,ZIPRASIDONA STADA 80 mg CAPSULAS DURAS EFG,Ziprasidona,Laboratorio Stada S.L.,Cápsula,Genérico,Comercializado,2012,131.32,1,80.0,0
+73569,ZOLAFREN FLAS 10 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Adamed Laboratorios S.L.U.,Bucodispersable,Genérico,Comercializado,2011,52.89,1,10.0,0
+73568,ZOLAFREN FLAS 15 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Adamed Laboratorios S.L.U.,Bucodispersable,Genérico,Comercializado,2011,79.33,1,15.0,0
+73567,ZOLAFREN FLAS 20 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Adamed Laboratorios S.L.U.,Bucodispersable,Genérico,Comercializado,2011,105.78,1,20.0,0
+73570,ZOLAFREN FLAS 5 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Adamed Laboratorios S.L.U.,Bucodispersable,Genérico,Comercializado,2011,26.44,1,5.0,0
+74760,ZOLAFREN 10 mg CAPSULAS DURAS EFG,Olanzapina,Adamed Laboratorios S.L.U.,Cápsula,Genérico,Comercializado,2011,52.89,1,10.0,0
+70351,ZOLAFREN 10 mg COMPRIMIDOS EFG,Olanzapina,Adamed Laboratorios S.L.U.,Comprimido,Genérico,Comercializado,2009,52.89,1,10.0,0
+74822,ZOLAFREN 15 mg CAPSULAS DURAS EFG,Olanzapina,Adamed Laboratorios S.L.U.,Cápsula,Genérico,Comercializado,2011,79.33,1,15.0,0
+74768,ZOLAFREN 20 mg CAPSULAS DURAS EFG,Olanzapina,Adamed Laboratorios S.L.U.,Cápsula,Genérico,Comercializado,2011,105.78,1,20.0,0
+74751,"ZOLAFREN 2,5 mg CAPSULAS DURAS EFG",Olanzapina,Adamed Laboratorios S.L.U.,Cápsula,Genérico,Comercializado,2011,13.22,1,2.5,0
+74752,ZOLAFREN 5 mg CAPSULAS DURAS EFG,Olanzapina,Adamed Laboratorios S.L.U.,Cápsula,Genérico,Comercializado,2011,26.44,1,5.0,0
+70350,ZOLAFREN 5 mg COMPRIMIDOS EFG,Olanzapina,Adamed Laboratorios S.L.U.,Comprimido,Genérico,Comercializado,2009,26.44,1,5.0,0
+74754,"ZOLAFREN 7,5 mg CAPSULAS DURAS EFG",Olanzapina,Adamed Laboratorios S.L.U.,Cápsula,Genérico,Comercializado,2011,79.33,1,7.5,0
+83309,ABEPAX 10 MG COMPRIMIDOS EFG,Aripiprazol,Uxa Farma S.A.,Comprimido,Genérico,Revocado,2018,47.18,0,10.0,0
+83310,ABEPAX 15 MG COMPRIMIDOS EFG,Aripiprazol,Uxa Farma S.A.,Comprimido,Genérico,Revocado,2018,47.18,0,15.0,0
+83311,ABEPAX 5 MG COMPRIMIDOS EFG,Aripiprazol,Uxa Farma S.A.,Comprimido,Genérico,Revocado,2018,47.18,0,5.0,0
+80580,ABIK 1 MG/ML SOLUCION ORAL EFG,Aripiprazol,Kern Pharma S.L.,Solución oral,Genérico,Comercializado,2016,25.27,1,1.0,0
+79154,ABIK 10 MG COMPRIMIDOS BUCODISPERSABLES EFG,Aripiprazol,Kern Pharma S.L.,Bucodispersable,Genérico,Comercializado,2014,70.76,0,10.0,0
+79151,ABIK 10 MG COMPRIMIDOS EFG,Aripiprazol,Kern Pharma S.L.,Comprimido,Genérico,Comercializado,2014,47.18,0,10.0,0
+79155,ABIK 15 MG COMPRIMIDOS BUCODISPERSABLES EFG,Aripiprazol,Kern Pharma S.L.,Bucodispersable,Genérico,Comercializado,2014,70.76,0,15.0,0
+79152,ABIK 15 MG COMPRIMIDOS EFG,Aripiprazol,Kern Pharma S.L.,Comprimido,Genérico,Comercializado,2014,47.18,0,15.0,0
+79153,ABIK 30 MG COMPRIMIDOS EFG,Aripiprazol,Kern Pharma S.L.,Comprimido,Genérico,Comercializado,2014,47.18,0,30.0,0
+79150,ABIK 5 MG COMPRIMIDOS EFG,Aripiprazol,Kern Pharma S.L.,Comprimido,Genérico,Comercializado,2014,47.18,0,5.0,0
+113882001,ABILIFY MAINTENA 300 MG POLVO Y DISOLVENTE PARA SUSPENSION INYECTABLE DE LIBERACION PROLONGADA,Aripiprazol,Otsuka Pharmaceutical S.A.,Inyectable,Marca,Comercializado,2014,315.49,1,300.0,2
+113882002,ABILIFY MAINTENA 400 MG POLVO Y DISOLVENTE PARA SUSPENSION INYECTABLE DE LIBERACION PROLONGADA,Aripiprazol,Otsuka Pharmaceutical S.A.,Inyectable,Marca,Comercializado,2014,315.49,1,400.0,2
+113882009,ABILIFY MAINTENA 720 MG SUSPENSION INYECTABLE DE LIBERACIÓN PROLONGADA EN JERINGA PRECARGADA,Aripiprazol,Otsuka Pharmaceutical S.A.,Inyectable,Marca,Comercializado,2024,499.27,1,720.0,4
+113882010,ABILIFY MAINTENA 960 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA,Aripiprazol,Otsuka Pharmaceutical S.A.,Inyectable,Marca,Comercializado,2024,499.27,1,960.0,4
+4276034,ABILIFY 1 MG/ML SOLUCION ORAL,Aripiprazol,Otsuka Pharmaceutical S.A.,Solución oral,Marca,Comercializado,2005,25.27,1,1.0,0
+4276033,ABILIFY 1 mg/ml SOLUCION ORAL,Aripiprazol,Bristol Myers Squibb S.A.,Solución oral,Marca,Autorizado sin lanzar,2005,25.27,0,1.0,0
+4276007,ABILIFY 10 MG COMPRIMIDOS,Aripiprazol,Otsuka Pharmaceutical S.A.,Comprimido,Marca,Comercializado,2004,47.18,1,10.0,0
+4276025,ABILIFY 10 mg COMPRIMIDOS BUCODISPERSABLES,Aripiprazol,Otsuka Pharmaceutical S.A.,Bucodispersable,Marca,Comercializado,2005,47.18,1,10.0,0
+4276012,ABILIFY 15 MG COMPRIMIDOS,Aripiprazol,Otsuka Pharmaceutical S.A.,Comprimido,Marca,Comercializado,2004,70.76,1,15.0,0
+4276028,ABILIFY 15 MG COMPRIMIDOS BUCODISPERSABLES,Aripiprazol,Otsuka Pharmaceutical S.A.,Bucodispersable,Marca,Comercializado,2005,70.76,1,15.0,0
+4276017,ABILIFY 30 MG COMPRIMIDOS,Aripiprazol,Bristol Myers Squibb S.A.,Comprimido,Marca,Comercializado,2004,141.51,1,30.0,0
+4276031,ABILIFY 30 mg COMPRIMIDOS BUCODISPERSABLES,Aripiprazol,Bristol Myers Squibb S.A.,Bucodispersable,Marca,Autorizado sin lanzar,2005,70.76,0,30.0,0
+4276002,ABILIFY 5 MG COMPRIMIDOS,Aripiprazol,Otsuka Pharmaceutical S.A.,Comprimido,Marca,Comercializado,2004,23.59,1,5.0,0
+4276036,"ABILIFY 7,5 MG/ML SOLUCION INYECTABLE",Aripiprazol,Otsuka Pharmaceutical S.A.,Inyectable,Marca,Comercializado,2006,5.76,1,7.5,0
+88906,ABILIUM 10 MG CAPSULAS DURAS EFG,Aripiprazol,Desitin Arzneimittel Gmbh,Cápsula,Genérico,Comercializado,2023,47.18,0,10.0,0
+88907,ABILIUM 15 MG CAPSULAS DURAS EFG,Aripiprazol,Desitin Arzneimittel Gmbh,Cápsula,Genérico,Comercializado,2023,47.18,0,15.0,0
+88905,ABILIUM 5 MG CAPSULAS DURAS EFG,Aripiprazol,Desitin Arzneimittel Gmbh,Cápsula,Genérico,Comercializado,2023,47.18,0,5.0,0
+88580,ABIPOL 10 MG CAPSULAS DURAS EFG,Aripiprazol,Abartis Pharma S.L.,Cápsula,Genérico,Comercializado,2023,47.18,1,10.0,0
+88582,ABIPOL 15 MG CAPSULAS DURAS EFG,Aripiprazol,Abartis Pharma S.L.,Cápsula,Genérico,Comercializado,2023,70.76,1,15.0,0
+88579,ABIPOL 5 MG CAPSULAS DURAS EFG,Aripiprazol,Abartis Pharma S.L.,Cápsula,Genérico,Comercializado,2023,23.59,1,5.0,0
+79771,ADEXYL 10 MG COMPRIMIDOS EFG,Aripiprazol,Mylan Pharmaceuticals S.L.,Comprimido,Genérico,Revocado,2015,47.18,1,10.0,0
+79773,ADEXYL 15 MG COMPRIMIDOS EFG,Aripiprazol,Mylan Pharmaceuticals S.L.,Comprimido,Genérico,Revocado,2015,70.76,1,15.0,0
+79772,ADEXYL 5 MG COMPRIMIDOS EFG,Aripiprazol,Mylan Pharmaceuticals S.L.,Comprimido,Genérico,Revocado,2015,23.59,1,5.0,0
+87586,AGAVAN 100 MG COMPRIMIDOS EFG,Clozapina,Aristo Pharma Iberia S.L.,Comprimido,Genérico,Revocado,2022,14.17,0,100.0,1
+87594,AGAVAN 200 MG COMPRIMIDOS EFG,Clozapina,Aristo Pharma Iberia S.L.,Comprimido,Genérico,Revocado,2022,14.17,0,200.0,1
+87585,AGAVAN 25 MG COMPRIMIDOS EFG,Clozapina,Aristo Pharma Iberia S.L.,Comprimido,Genérico,Revocado,2022,14.17,0,25.0,1
+88994,AGAVAN 50 MG COMPRIMIDOS EFG,Clozapina,Aristo Pharma Iberia S.L.,Comprimido,Genérico,Revocado,2023,14.17,0,50.0,1
+91266,AKITEX 1 MG/ML SOLUCION ORAL EFG,Aripiprazol,Laboratorios Combix S.L.U.,Solución oral,Genérico,Autorizado sin lanzar,2026,25.27,0,1.0,0
+89904,AKITEX 10 MG COMPRIMIDOS EFG,Aripiprazol,Laboratorios Combix S.L.U.,Comprimido,Genérico,Autorizado sin lanzar,2024,47.18,0,10.0,0
+89905,AKITEX 15 MG COMPRIMIDOS EFG,Aripiprazol,Laboratorios Combix S.L.U.,Comprimido,Genérico,Autorizado sin lanzar,2024,47.18,0,15.0,0
+89903,AKITEX 5 MG COMPRIMIDOS EFG,Aripiprazol,Laboratorios Combix S.L.U.,Comprimido,Genérico,Autorizado sin lanzar,2024,47.18,0,5.0,0
+81605,AMISULPRIDA AUROBINDO 100 MG COMPRIMIDOS EFG,Amisulprida,Laboratorios Aurobindo S.L.U.,Comprimido,Genérico,Revocado,2017,19.94,1,100.0,0
+81607,AMISULPRIDA AUROBINDO 200 MG COMPRIMIDOS EFG,Amisulprida,Laboratorios Aurobindo S.L.U.,Comprimido,Genérico,Revocado,2017,39.87,1,200.0,0
+81606,AMISULPRIDA AUROBINDO 400 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Amisulprida,Laboratorios Aurobindo S.L.U.,Comprimido,Genérico,Revocado,2017,39.87,1,400.0,3
+82057,AMISULPRIDA AUROVITAS 100 MG COMPRIMIDOS EFG,Amisulprida,"Aurovitas Spain, S.A.U.",Comprimido,Genérico,Comercializado,2017,19.94,1,100.0,0
+82058,AMISULPRIDA AUROVITAS 200 MG COMPRIMIDOS EFG,Amisulprida,"Aurovitas Spain, S.A.U.",Comprimido,Genérico,Comercializado,2017,39.87,1,200.0,0
+82059,AMISULPRIDA AUROVITAS 400 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Amisulprida,"Aurovitas Spain, S.A.U.",Comprimido,Genérico,Comercializado,2017,39.87,1,400.0,3
+69904,AMISULPRIDA TEVA-RATIOPHARM 400 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Amisulprida,Teva Pharma S.L.U.,Comprimido,Genérico,Revocado,2008,39.87,1,400.0,3
+79698,APALOZ 10 MG COMPRIMIDOS BUCODISPERSABLES EFG,Aripiprazol,Laboratorios Alter S.A.,Bucodispersable,Genérico,Comercializado,2015,47.18,1,10.0,0
+79684,APALOZ 10 MG COMPRIMIDOS EFG,Aripiprazol,Laboratorios Alter S.A.,Comprimido,Genérico,Comercializado,2015,47.18,1,10.0,0
+79699,APALOZ 15 MG COMPRIMIDOS BUCODISPERSABLES EFG,Aripiprazol,Laboratorios Alter S.A.,Bucodispersable,Genérico,Comercializado,2015,70.76,1,15.0,0
+79685,APALOZ 15 MG COMPRIMIDOS EFG,Aripiprazol,Laboratorios Alter S.A.,Comprimido,Genérico,Comercializado,2015,70.76,1,15.0,0
+88719,APALOZ 20 MG COMPRIMIDOS,Aripiprazol,Laboratorios Alter S.A.,Comprimido,Marca,Comercializado,2023,94.34,1,20.0,0
+88624,APALOZ 20 MG COMPRIMIDOS BUCODISPERSABLES,Aripiprazol,Laboratorios Alter S.A.,Bucodispersable,Marca,Comercializado,2023,94.34,1,20.0,0
+84962,APALOZ 30 MG COMPRIMIDOS BUCODISPERSABLES EFG,Aripiprazol,Laboratorios Alter S.A.,Bucodispersable,Genérico,Comercializado,2020,141.51,1,30.0,0
+84961,APALOZ 30 MG COMPRIMIDOS EFG,Aripiprazol,Laboratorios Alter S.A.,Comprimido,Genérico,Comercializado,2020,141.51,1,30.0,0
+79683,APALOZ 5 MG COMPRIMIDOS EFG,Aripiprazol,Laboratorios Alter S.A.,Comprimido,Genérico,Comercializado,2015,23.59,1,5.0,0
+73789,ARENBIL FLAS 10 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Neuraxpharm Spain S.L.U.,Bucodispersable,Genérico,Comercializado,2011,52.89,1,10.0,0
+74138,ARENBIL FLAS 15 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Neuraxpharm Spain S.L.U.,Bucodispersable,Genérico,Comercializado,2011,79.33,1,15.0,0
+74139,ARENBIL FLAS 20 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Neuraxpharm Spain S.L.U.,Bucodispersable,Genérico,Comercializado,2011,105.78,1,20.0,0
+73788,ARENBIL FLAS 5 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Neuraxpharm Spain S.L.U.,Bucodispersable,Genérico,Comercializado,2011,26.44,1,5.0,0
+68993,ARENBIL 10 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Olanzapina,Neuraxpharm Spain S.L.U.,Comprimido,Genérico,Comercializado,2007,52.89,1,10.0,0
+68990,"ARENBIL 2,5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",Olanzapina,Neuraxpharm Spain S.L.U.,Comprimido,Genérico,Comercializado,2007,13.22,1,2.5,0
+68991,ARENBIL 5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Olanzapina,Neuraxpharm Spain S.L.U.,Comprimido,Genérico,Comercializado,2007,26.44,1,5.0,0
+68992,"ARENBIL 7,5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",Olanzapina,Neuraxpharm Spain S.L.U.,Comprimido,Genérico,Comercializado,2007,79.33,1,7.5,0
+1151045008,ARIPIPRAZOL ACCORD 10 MG COMPRIMIDOS EFG,Aripiprazol,Accord Healthcare S.L.U.,Comprimido,Genérico,Autorizado sin lanzar,2016,47.18,0,10.0,0
+1151045014,ARIPIPRAZOL ACCORD 15 MG COMPRIMIDOS EFG,Aripiprazol,Accord Healthcare S.L.U.,Comprimido,Genérico,Autorizado sin lanzar,2016,70.76,1,15.0,0
+1151045020,ARIPIPRAZOL ACCORD 30 MG COMPRIMIDOS EFG,Aripiprazol,Accord Healthcare S.L.U.,Comprimido,Genérico,Autorizado sin lanzar,2016,141.51,1,30.0,0
+1151045002,ARIPIPRAZOL ACCORD 5 MG COMPRIMIDOS EFG,Aripiprazol,Accord Healthcare S.L.U.,Comprimido,Genérico,Autorizado sin lanzar,2016,23.59,1,5.0,0
+80187,ARIPIPRAZOL ALMUS 10 MG COMPRIMIDOS EFG,Aripiprazol,Almus Farmaceutica S.A.U.,Comprimido,Genérico,Comercializado,2015,47.18,1,10.0,0
+80188,ARIPIPRAZOL ALMUS 15 MG COMPRIMIDOS EFG,Aripiprazol,Almus Farmaceutica S.A.U.,Comprimido,Genérico,Comercializado,2015,70.76,1,15.0,0
+80186,ARIPIPRAZOL ALMUS 5 MG COMPRIMIDOS EFG,Aripiprazol,Almus Farmaceutica S.A.U.,Comprimido,Genérico,Comercializado,2015,23.59,1,5.0,0
+86186,ARIPIPRAZOL ALTER GENERICOS 30 MG COMPRIMIDOS BUCODISPERSABLES EFG,Aripiprazol,Laboratorios Alter S.A.,Bucodispersable,Genérico,Comercializado,2021,141.51,1,30.0,0
+86187,ARIPIPRAZOL ALTER GENERICOS 30 MG COMPRIMIDOS EFG,Aripiprazol,Laboratorios Alter S.A.,Comprimido,Genérico,Comercializado,2021,141.51,1,30.0,0
+79686,ARIPIPRAZOL ALTER 10 MG COMPRIMIDOS BUCODISPERSABLES EFG,Aripiprazol,Laboratorios Alter S.A.,Bucodispersable,Genérico,Comercializado,2015,47.18,1,10.0,0
+79689,ARIPIPRAZOL ALTER 10 MG COMPRIMIDOS EFG,Aripiprazol,Laboratorios Alter S.A.,Comprimido,Genérico,Comercializado,2015,47.18,1,10.0,0
+79687,ARIPIPRAZOL ALTER 15 MG COMPRIMIDOS BUCODISPERSABLES EFG,Aripiprazol,Laboratorios Alter S.A.,Bucodispersable,Genérico,Comercializado,2015,70.76,1,15.0,0
+79688,ARIPIPRAZOL ALTER 15 MG COMPRIMIDOS EFG,Aripiprazol,Laboratorios Alter S.A.,Comprimido,Genérico,Comercializado,2015,70.76,1,15.0,0
+88720,ARIPIPRAZOL ALTER 20 MG COMPRIMIDOS,Aripiprazol,Laboratorios Alter S.A.,Comprimido,Marca,Comercializado,2023,94.34,1,20.0,0
+88669,ARIPIPRAZOL ALTER 20 MG COMPRIMIDOS BUCODISPERSABLES,Aripiprazol,Laboratorios Alter S.A.,Bucodispersable,Marca,Comercializado,2023,94.34,1,20.0,0
+79690,ARIPIPRAZOL ALTER 5 MG COMPRIMIDOS EFG,Aripiprazol,Laboratorios Alter S.A.,Comprimido,Genérico,Comercializado,2015,23.59,1,5.0,0
+80433,ARIPIPRAZOL ARISTO 10 mg COMPRIMIDOS EFG,Aripiprazol,Aristo Pharma Iberia S.L.,Comprimido,Genérico,Revocado,2015,47.18,0,10.0,0
+80434,ARIPIPRAZOL ARISTO 15 mg COMPRIMIDOS EFG,Aripiprazol,Aristo Pharma Iberia S.L.,Comprimido,Genérico,Revocado,2015,47.18,0,15.0,0
+80435,ARIPIPRAZOL ARISTO 5 mg COMPRIMIDOS EFG,Aripiprazol,Aristo Pharma Iberia S.L.,Comprimido,Genérico,Revocado,2015,47.18,0,5.0,0
+83850,ARIPIPRAZOL AUROVITAS 1 MG/ML SOLUCION ORAL EFG,Aripiprazol,"Aurovitas Spain, S.A.U.",Solución oral,Genérico,Comercializado,2019,25.27,1,1.0,0
+79949,ARIPIPRAZOL AUROVITAS 10 MG COMPRIMIDOS EFG,Aripiprazol,"Aurovitas Spain, S.A.U.",Comprimido,Genérico,Comercializado,2015,47.18,1,10.0,0
+79950,ARIPIPRAZOL AUROVITAS 15 MG COMPRIMIDOS EFG,Aripiprazol,"Aurovitas Spain, S.A.U.",Comprimido,Genérico,Comercializado,2015,70.76,1,15.0,0
+79948,ARIPIPRAZOL AUROVITAS 5 MG COMPRIMIDOS EFG,Aripiprazol,"Aurovitas Spain, S.A.U.",Comprimido,Genérico,Comercializado,2015,23.59,1,5.0,0
+80185,ARIPIPRAZOL CINFA 30 MG COMPRIMIDOS EFG,Aripiprazol,Laboratorios Cinfa S.A.,Comprimido,Genérico,Comercializado,2015,141.51,1,30.0,0
+91267,ARIPIPRAZOL COMBIX 1 MG/ML SOLUCION ORAL EFG,Aripiprazol,Laboratorios Combix S.L.U.,Solución oral,Genérico,Autorizado sin lanzar,2026,25.27,0,1.0,0
+79973,ARIPIPRAZOL COMBIX 10 MG COMPRIMIDOS EFG,Aripiprazol,Laboratorios Combix S.L.U.,Comprimido,Genérico,Comercializado,2015,47.18,1,10.0,0
+79974,ARIPIPRAZOL COMBIX 15 MG COMPRIMIDOS EFG,Aripiprazol,Laboratorios Combix S.L.U.,Comprimido,Genérico,Comercializado,2015,70.76,1,15.0,0
+79972,ARIPIPRAZOL COMBIX 5 MG COMPRIMIDOS EFG,Aripiprazol,Laboratorios Combix S.L.U.,Comprimido,Genérico,Comercializado,2015,23.59,1,5.0,0
+85582,ARIPIPRAZOL HEC PHARM 10 MG COMPRIMIDOS BUCODISPERSABLES EFG,Aripiprazol,Hec Pharm Gmbh,Bucodispersable,Genérico,Revocado,2020,70.76,0,10.0,0
+85259,ARIPIPRAZOL HEC PHARM 10 MG COMPRIMIDOS EFG,Aripiprazol,Hec Pharm Gmbh,Comprimido,Genérico,Revocado,2020,47.18,0,10.0,0
+85583,ARIPIPRAZOL HEC PHARM 15 MG COMPRIMIDOS BUCODISPERSABLES EFG,Aripiprazol,Hec Pharm Gmbh,Bucodispersable,Genérico,Revocado,2020,70.76,0,15.0,0
+85260,ARIPIPRAZOL HEC PHARM 5 MG COMPRIMIDOS EFG,Aripiprazol,Hec Pharm Gmbh,Comprimido,Genérico,Revocado,2020,47.18,0,5.0,0
+81777,ARIPIPRAZOL KRKA 10 mg COMPRIMIDOS EFG,Aripiprazol,Krka Farmaceutica S.L.,Comprimido,Genérico,Comercializado,2017,47.18,1,10.0,0
+81776,ARIPIPRAZOL KRKA 15 mg COMPRIMIDOS EFG,Aripiprazol,Krka Farmaceutica S.L.,Comprimido,Genérico,Comercializado,2017,70.76,1,15.0,0
+84813,ARIPIPRAZOL LABORATORIO STADA 10 MG COMPRIMIDOS EFG,Aripiprazol,Laboratorio Stada S.L.,Comprimido,Genérico,Revocado,2020,47.18,0,10.0,0
+84814,ARIPIPRAZOL LABORATORIO STADA 15 MG COMPRIMIDOS EFG,Aripiprazol,Laboratorio Stada S.L.,Comprimido,Genérico,Revocado,2020,47.18,0,15.0,0
+84815,ARIPIPRAZOL LABORATORIO STADA 30 MG COMPRIMIDOS EFG,Aripiprazol,Laboratorio Stada S.L.,Comprimido,Genérico,Revocado,2020,47.18,0,30.0,0
+84816,ARIPIPRAZOL LABORATORIO STADA 5 MG COMPRIMIDOS EFG,Aripiprazol,Laboratorio Stada S.L.,Comprimido,Genérico,Revocado,2020,47.18,0,5.0,0
+88890,ARIPIPRAZOL LABORATORIOS LICONSA 10 MG COMPRIMIDOS EFG,Aripiprazol,Laboratorios Liconsa S.A.,Comprimido,Genérico,Autorizado sin lanzar,2024,47.18,0,10.0,0
+88889,ARIPIPRAZOL LABORATORIOS LICONSA 15 MG COMPRIMIDOS EFG,Aripiprazol,Laboratorios Liconsa S.A.,Comprimido,Genérico,Autorizado sin lanzar,2024,47.18,0,15.0,0
+88888,ARIPIPRAZOL LABORATORIOS LICONSA 20 MG COMPRIMIDOS,Aripiprazol,Laboratorios Liconsa S.A.,Comprimido,Marca,Autorizado sin lanzar,2024,47.18,0,20.0,0
+90668,"ARIPIPRAZOL LABORATORIOS LICONSA 2,5 MG COMPRIMIDOS",Aripiprazol,Laboratorios Liconsa S.A.,Comprimido,Marca,Autorizado sin lanzar,2025,47.18,0,2.5,0
+88887,ARIPIPRAZOL LABORATORIOS LICONSA 30 MG COMPRIMIDOS EFG,Aripiprazol,Laboratorios Liconsa S.A.,Comprimido,Genérico,Autorizado sin lanzar,2024,47.18,0,30.0,0
+88891,ARIPIPRAZOL LABORATORIOS LICONSA 5 MG COMPRIMIDOS EFG,Aripiprazol,Laboratorios Liconsa S.A.,Comprimido,Genérico,Autorizado sin lanzar,2024,47.18,0,5.0,0
+79455,ARIPIPRAZOL LESVI 10 MG COMPRIMIDOS EFG,Aripiprazol,Laboratorios Lesvi Sl,Comprimido,Genérico,Revocado,2015,47.18,0,10.0,0
+79454,ARIPIPRAZOL LESVI 15 MG COMPRIMIDOS EFG,Aripiprazol,Laboratorios Lesvi Sl,Comprimido,Genérico,Revocado,2015,47.18,0,15.0,0
+79452,ARIPIPRAZOL LESVI 5 MG COMPRIMIDOS EFG,Aripiprazol,Laboratorios Lesvi Sl,Comprimido,Genérico,Revocado,2015,47.18,0,5.0,0
+80183,ARIPIPRAZOL LICONSA 10 MG COMPRIMIDOS EFG,Aripiprazol,Laboratorios Liconsa S.A.,Comprimido,Genérico,Autorizado sin lanzar,2015,47.18,0,10.0,0
+80184,ARIPIPRAZOL LICONSA 15 MG COMPRIMIDOS EFG,Aripiprazol,Laboratorios Liconsa S.A.,Comprimido,Genérico,Autorizado sin lanzar,2015,47.18,0,15.0,0
+80182,ARIPIPRAZOL LICONSA 5 MG COMPRIMIDOS EFG,Aripiprazol,Laboratorios Liconsa S.A.,Comprimido,Genérico,Autorizado sin lanzar,2015,47.18,0,5.0,0
+79776,ARIPIPRAZOL MABO 10 MG COMPRIMIDOS EFG,Aripiprazol,Mabo Farma S.A.,Comprimido,Genérico,Comercializado,2015,47.18,1,10.0,0
+79777,ARIPIPRAZOL MABO 15 MG COMPRIMIDOS EFG,Aripiprazol,Mabo Farma S.A.,Comprimido,Genérico,Comercializado,2015,70.76,1,15.0,0
+79775,ARIPIPRAZOL MABO 5 MG COMPRIMIDOS EFG,Aripiprazol,Mabo Farma S.A.,Comprimido,Genérico,Comercializado,2015,23.59,1,5.0,0
+83631,ARIPIPRAZOL MEIJI 10 MG COMPRIMIDOS EFG,Aripiprazol,Meiji Pharma Spain S.A.,Comprimido,Genérico,Revocado,2018,47.18,0,10.0,0
+83632,ARIPIPRAZOL MEIJI 15 MG COMPRIMIDOS EFG,Aripiprazol,Meiji Pharma Spain S.A.,Comprimido,Genérico,Revocado,2018,47.18,0,15.0,0
+83633,ARIPIPRAZOL MEIJI 5 MG COMPRIMIDOS EFG,Aripiprazol,Meiji Pharma Spain S.A.,Comprimido,Genérico,Revocado,2018,47.18,0,5.0,0
+1151005005,ARIPIPRAZOL MYLAN PHARMA 10 mg COMPRIMIDOS EFG,Aripiprazol,Viatris Pharmaceuticals S.L.U.,Comprimido,Genérico,Comercializado,2021,47.18,1,10.0,0
+1151005008,ARIPIPRAZOL MYLAN PHARMA 15 mg COMPRIMIDOS EFG,Aripiprazol,Viatris Pharmaceuticals S.L.U.,Comprimido,Genérico,Comercializado,2021,70.76,1,15.0,0
+1151005002,ARIPIPRAZOL MYLAN PHARMA 5 mg COMPRIMIDOS EFG,Aripiprazol,Viatris Pharmaceuticals S.L.U.,Comprimido,Genérico,Comercializado,2021,23.59,1,5.0,0
+89143,ARIPIPRAZOL NORMOGEN 20 MG COMPRIMIDOS,Aripiprazol,Laboratorios Normon S.A.,Comprimido,Marca,Revocado,2023,47.18,0,20.0,0
+89359,ARIPIPRAZOL NORMOGEN 30 MG COMPRIMIDOS BUCODISPERSABLES EFG,Aripiprazol,Laboratorios Normon S.A.,Bucodispersable,Genérico,Revocado,2024,70.76,0,30.0,0
+80777,ARIPIPRAZOL OLPHA 10 MG COMPRIMIDOS EFG,Aripiprazol,Olpha As,Comprimido,Genérico,Comercializado,2016,47.18,1,10.0,0
+80778,ARIPIPRAZOL OLPHA 15 MG COMPRIMIDOS EFG,Aripiprazol,Olpha As,Comprimido,Genérico,Autorizado sin lanzar,2016,47.18,0,15.0,0
+80779,ARIPIPRAZOL OLPHA 30 MG COMPRIMIDOS EFG,Aripiprazol,Olpha As,Comprimido,Genérico,Autorizado sin lanzar,2016,47.18,0,30.0,0
+80780,ARIPIPRAZOL OLPHA 5 MG COMPRIMIDOS EFG,Aripiprazol,Olpha As,Comprimido,Genérico,Comercializado,2016,23.59,1,5.0,0
+86373,ARIPIPRAZOL PENSA 10 MG COMPRIMIDOS EFG,Aripiprazol,Towa Pharmaceutical S.A.,Comprimido,Genérico,Comercializado,2021,47.18,1,10.0,0
+86375,ARIPIPRAZOL PENSA 15 MG COMPRIMIDOS EFG,Aripiprazol,Towa Pharmaceutical S.A.,Comprimido,Genérico,Comercializado,2021,70.76,1,15.0,0
+86374,ARIPIPRAZOL PENSA 5 MG COMPRIMIDOS EFG,Aripiprazol,Towa Pharmaceutical S.A.,Comprimido,Genérico,Comercializado,2021,23.59,1,5.0,0
+79377,ARIPIPRAZOL QUALIGEN 10 MG COMPRIMIDOS EFG,Aripiprazol,Neuraxpharm Spain S.L.U.,Comprimido,Genérico,Comercializado,2015,47.18,1,10.0,0
+79379,ARIPIPRAZOL QUALIGEN 15 MG COMPRIMIDOS EFG,Aripiprazol,Neuraxpharm Spain S.L.U.,Comprimido,Genérico,Comercializado,2015,70.76,1,15.0,0
+83349,ARIPIPRAZOL QUALIGEN 20 MG COMPRIMIDOS,Aripiprazol,Neuraxpharm Spain S.L.U.,Comprimido,Marca,Comercializado,2018,94.34,1,20.0,0
+79453,ARIPIPRAZOL QUALIGEN 30 MG COMPRIMIDOS EFG,Aripiprazol,Neuraxpharm Spain S.L.,Comprimido,Genérico,Revocado,2015,47.18,0,30.0,0
+79378,ARIPIPRAZOL QUALIGEN 5 MG COMPRIMIDOS EFG,Aripiprazol,Neuraxpharm Spain S.L.U.,Comprimido,Genérico,Comercializado,2015,23.59,1,5.0,0
+79780,ARIPIPRAZOL RATIO 10 MG COMPRIMIDOS BUCODISPERSABLES EFG,Aripiprazol,Teva Pharma S.L.U.,Bucodispersable,Genérico,Revocado,2015,47.18,1,10.0,0
+79785,ARIPIPRAZOL RATIO 15 MG COMPRIMIDOS BUCODISPERSABLES EFG,Aripiprazol,Teva Pharma S.L.U.,Bucodispersable,Genérico,Revocado,2015,70.76,1,15.0,0
+79513,ARIPIPRAZOL RATIOPHARM 10 MG COMPRIMIDOS EFG,Aripiprazol,Teva Pharma S.L.U.,Comprimido,Genérico,Comercializado,2015,47.18,1,10.0,2
+79514,ARIPIPRAZOL RATIOPHARM 15 MG COMPRIMIDOS EFG,Aripiprazol,Teva Pharma S.L.U.,Comprimido,Genérico,Revocado,2015,70.76,1,15.0,2
+79512,ARIPIPRAZOL RATIOPHARM 5 MG COMPRIMIDOS EFG,Aripiprazol,Teva Pharma S.L.U.,Comprimido,Genérico,Revocado,2015,23.59,1,5.0,2
+91253,ARIPIPRAZOL STADA 300 MG POLVO Y DISOLVENTE PARA SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EFG,Aripiprazol,Laboratorio Stada S.L.,Inyectable,Genérico,Autorizado sin lanzar,2026,315.49,0,300.0,2
+91252,ARIPIPRAZOL STADA 400 MG POLVO Y DISOLVENTE PARA SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EFG,Aripiprazol,Laboratorio Stada S.L.,Inyectable,Genérico,Autorizado sin lanzar,2026,315.49,0,400.0,2
+79586,ARIPIPRAZOL TAD 10 MG COMPRIMIDOS EFG,Aripiprazol,Krka Farmaceutica S.L.,Comprimido,Genérico,Revocado,2015,47.18,0,10.0,0
+79587,ARIPIPRAZOL TAD 15 MG COMPRIMIDOS EFG,Aripiprazol,Krka Farmaceutica S.L.,Comprimido,Genérico,Revocado,2015,47.18,0,15.0,0
+79588,ARIPIPRAZOL TAD 30 MG COMPRIMIDOS EFG,Aripiprazol,Krka Farmaceutica S.L.,Comprimido,Genérico,Comercializado,2015,141.51,1,30.0,0
+79585,ARIPIPRAZOL TAD 5 MG COMPRIMIDOS EFG,Aripiprazol,Krka Farmaceutica S.L.,Comprimido,Genérico,Revocado,2015,47.18,0,5.0,0
+80785,ARIPIPRAZOL TARBIS FARMA 10 mg COMPRIMIDOS EFG,Aripiprazol,Tarbis Farma S.L.,Comprimido,Genérico,Comercializado,2016,47.18,1,10.0,0
+80786,ARIPIPRAZOL TARBIS FARMA 15 mg COMPRIMIDOS EFG,Aripiprazol,Tarbis Farma S.L.,Comprimido,Genérico,Comercializado,2016,70.76,1,15.0,0
+80787,ARIPIPRAZOL TARBIS FARMA 5 mg COMPRIMIDOS EFG,Aripiprazol,Tarbis Farma S.L.,Comprimido,Genérico,Comercializado,2016,23.59,1,5.0,0
+79764,ARIPIPRAZOL TARBIS 15 MG COMPRIMIDOS EFG,Aripiprazol,Tarbis Farma S.L.,Comprimido,Genérico,Autorizado sin lanzar,2015,70.76,1,15.0,0
+79778,ARIPIPRAZOL TEVAGEN 10 MG COMPRIMIDOS BUCODISPERSABLES EFG,Aripiprazol,Teva Pharma S.L.U.,Bucodispersable,Genérico,Comercializado,2015,47.18,1,10.0,2
+79779,ARIPIPRAZOL TEVAGEN 15 MG COMPRIMIDOS BUCODISPERSABLES EFG,Aripiprazol,Teva Pharma S.L.U.,Bucodispersable,Genérico,Comercializado,2015,70.76,1,15.0,2
+79692,ARIPIPRAZOL TEVA-RATIOPHARM 10 MG COMPRIMIDOS EFG,Aripiprazol,Teva Pharma S.L.U.,Comprimido,Genérico,Comercializado,2015,47.18,1,10.0,2
+79691,ARIPIPRAZOL TEVA-RATIOPHARM 15 MG COMPRIMIDOS EFG,Aripiprazol,Teva Pharma S.L.U.,Comprimido,Genérico,Comercializado,2015,70.76,1,15.0,2
+79693,ARIPIPRAZOL TEVA-RATIOPHARM 5 MG COMPRIMIDOS EFG,Aripiprazol,Teva Pharma S.L.U.,Comprimido,Genérico,Comercializado,2015,23.59,1,5.0,2
+80166,ARIPIPRAZOL VIR 10 MG COMPRIMIDOS BUCODISPERSABLES EFG,Aripiprazol,Industria Quimica Y Farmaceutica Vir S.A.,Bucodispersable,Genérico,Revocado,2015,47.18,1,10.0,0
+80442,ARIPIPRAZOL VIR 10 MG COMPRIMIDOS EFG,Aripiprazol,Industria Quimica Y Farmaceutica Vir S.A.,Comprimido,Genérico,Comercializado,2015,47.18,1,10.0,0
+80165,ARIPIPRAZOL VIR 15 MG COMPRIMIDOS BUCODISPERSABLES EFG,Aripiprazol,Industria Quimica Y Farmaceutica Vir S.A.,Bucodispersable,Genérico,Revocado,2015,70.76,1,15.0,0
+80443,ARIPIPRAZOL VIR 15 MG COMPRIMIDOS EFG,Aripiprazol,Industria Quimica Y Farmaceutica Vir S.A.,Comprimido,Genérico,Comercializado,2015,70.76,1,15.0,0
+80441,ARIPIPRAZOL VIR 5 MG COMPRIMIDOS EFG,Aripiprazol,Industria Quimica Y Farmaceutica Vir S.A.,Comprimido,Genérico,Comercializado,2015,23.59,1,5.0,0
+1151009007,ARIPIPRAZOL ZENTIVA 10 MG COMPRIMIDOS EFG,Aripiprazol,Zentiva K.S.,Comprimido,Genérico,Autorizado sin lanzar,2015,47.18,0,10.0,0
+1151009012,ARIPIPRAZOL ZENTIVA 15 MG COMPRIMIDOS EFG,Aripiprazol,Zentiva K.S.,Comprimido,Genérico,Autorizado sin lanzar,2015,47.18,0,15.0,0
+1151009002,ARIPIPRAZOL ZENTIVA 5 MG COMPRIMIDOS EFG,Aripiprazol,Zentiva K.S.,Comprimido,Genérico,Autorizado sin lanzar,2015,47.18,0,5.0,0
+81870,ARIPIPRAZOL 1 MG/ML SOLUCION ORAL EFG,Aripiprazol,Medsolutions (Europe) Limited,Solución oral,Genérico,Autorizado sin lanzar,2020,25.27,0,1.0,0
+79892,ARIZOL FLAS 10 MG COMPRIMIDOS BUCODISPERSABLES EFG,Aripiprazol,Neuraxpharm Spain S.L.U.,Bucodispersable,Genérico,Comercializado,2015,47.18,1,10.0,0
+79891,ARIZOL FLAS 15 MG COMPRIMIDOS BUCODISPERSABLES EFG,Aripiprazol,Neuraxpharm Spain S.L.U.,Bucodispersable,Genérico,Comercializado,2015,70.76,1,15.0,0
+79893,ARIZOL FLAS 30 MG COMPRIMIDOS BUCODISPERSABLES EFG,Aripiprazol,Neuraxpharm Spain S.L.U.,Bucodispersable,Genérico,Comercializado,2015,141.51,1,30.0,0
+79449,ARIZOL 10 MG COMPRIMIDOS EFG,Aripiprazol,Neuraxpharm Spain S.L.U.,Comprimido,Genérico,Comercializado,2015,47.18,1,10.0,0
+79450,ARIZOL 15 MG COMPRIMIDOS EFG,Aripiprazol,Neuraxpharm Spain S.L.U.,Comprimido,Genérico,Comercializado,2015,70.76,1,15.0,0
+83350,ARIZOL 20 MG COMPRIMIDOS,Aripiprazol,Neuraxpharm Spain S.L.U.,Comprimido,Marca,Comercializado,2018,94.34,1,20.0,0
+79451,ARIZOL 30 MG COMPRIMIDOS EFG,Aripiprazol,Neuraxpharm Spain S.L.U.,Comprimido,Genérico,Comercializado,2015,141.51,1,30.0,2
+79448,ARIZOL 5 MG COMPRIMIDOS EFG,Aripiprazol,Neuraxpharm Spain S.L.U.,Comprimido,Genérico,Comercializado,2015,23.59,1,5.0,0
+66588,ARKETIN 1 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Neuraxpharm Spain S.L.U.,Comprimido,Genérico,Comercializado,2005,2.73,1,1.0,0
+66589,ARKETIN 3 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Neuraxpharm Spain S.L.U.,Comprimido,Genérico,Comercializado,2005,8.2,1,3.0,0
+66590,ARKETIN 6 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Neuraxpharm Spain S.L.U.,Comprimido,Genérico,Comercializado,2005,24.59,1,6.0,0
+80220,ATILDON FLAS 10 MG COMPRIMIDOS BUCODISPERSABLES EFG,Aripiprazol,Accord Healthcare S.L.U.,Bucodispersable,Genérico,Autorizado sin lanzar,2017,47.18,1,10.0,0
+80221,ATILDON FLAS 15 MG COMPRIMIDOS BUCODISPERSABLES EFG,Aripiprazol,Accord Healthcare S.L.U.,Bucodispersable,Genérico,Autorizado sin lanzar,2017,70.76,1,15.0,0
+80222,ATILDON FLAS 30 MG COMPRIMIDOS BUCODISPERSABLES EFG,Aripiprazol,Accord Healthcare S.L.U.,Bucodispersable,Genérico,Autorizado sin lanzar,2017,141.51,1,30.0,0
+86805,ATILDON 10 MG COMPRIMIDOS EFG,Aripiprazol,Intas Third Party Sales 2005 S.L.,Comprimido,Genérico,Revocado,2022,47.18,0,10.0,0
+86806,ATILDON 15 MG COMPRIMIDOS EFG,Aripiprazol,Intas Third Party Sales 2005 S.L.,Comprimido,Genérico,Revocado,2022,47.18,0,15.0,0
+86807,ATILDON 30 MG COMPRIMIDOS EFG,Aripiprazol,Intas Third Party Sales 2005 S.L.,Comprimido,Genérico,Revocado,2022,47.18,0,30.0,0
+86808,ATILDON 5 MG COMPRIMIDOS EFG,Aripiprazol,Intas Third Party Sales 2005 S.L.,Comprimido,Genérico,Revocado,2022,47.18,0,5.0,0
+81048,ATROLAK PROLONG 150 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Accord Healthcare S.L.U.,Liberación modificada,Genérico,Autorizado sin lanzar,2016,64.82,0,150.0,1
+74755,ATROLAK PROLONG 200 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Accord Healthcare S.L.U.,Liberación modificada,Genérico,Autorizado sin lanzar,2012,64.82,1,200.0,1
+74757,ATROLAK PROLONG 300 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Accord Healthcare S.L.U.,Liberación modificada,Genérico,Comercializado,2012,97.22,1,300.0,3
+74758,ATROLAK PROLONG 400MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Accord Healthcare S.L.U.,Liberación modificada,Genérico,Comercializado,2012,129.63,1,400.0,3
+77977,ATROLAK PROLONG 50 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Accord Healthcare S.L.U.,Liberación modificada,Genérico,Autorizado sin lanzar,2013,2.7,1,50.0,1
+86246,BACEQ 100 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EFG,Paliperidona,Teva Pharma S.L.U.,Inyectable,Genérico,Revocado,2021,187.29,1,100.0,2
+86243,BACEQ 150 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EFG,Paliperidona,Teva Pharma S.L.U.,Inyectable,Genérico,Revocado,2021,262.27,1,150.0,2
+86247,BACEQ 150 MG y BACEQ 100 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EFG,Paliperidona,Teva Pharma S.L.U.,Inyectable,Genérico,Revocado,2021,187.29,0,250.0,2
+86245,BACEQ 50 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EFG,Paliperidona,Teva Pharma S.L.U.,Inyectable,Genérico,Revocado,2021,187.29,0,50.0,2
+86244,BACEQ 75 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EFG,Paliperidona,Teva Pharma S.L.U.,Inyectable,Genérico,Revocado,2021,152.41,1,75.0,2
+1201453008,BYANNLI 1.000 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA,Paliperidona,Janssen Cilag S.A.,Inyectable,Marca,Comercializado,2022,1467.94,1,1000.0,4
+1201453007,BYANNLI 700 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA,Paliperidona,Janssen Cilag S.A.,Inyectable,Marca,Comercializado,2022,1045.0,1,700.0,4
+60875,CLOPIXOL ACUFASE 50 mg/ml SOLUCION INYECTABLE,Zuclopentixol,Lundbeck Espana S.A.,Inyectable,Marca,Comercializado,1995,9.79,1,50.0,0
+60874,CLOPIXOL DEPOT 200 mg/ml SOLUCION INYECTABLE,Zuclopentixol,Lundbeck Espana S.A.,Inyectable,Marca,Comercializado,1995,8.26,1,200.0,0
+60872,CLOPIXOL 10 mg COMPRIMIDOS RECUBIERTOS CON PELICULA,Zuclopentixol,Lundbeck Espana S.A.,Comprimido,Marca,Comercializado,1995,13.39,0,10.0,0
+60871,CLOPIXOL 20 mg/ml GOTAS ORALES EN SOLUCION,Zuclopentixol,Lundbeck Espana S.A.,Solución oral,Marca,Comercializado,1995,9.43,1,20.0,0
+60873,CLOPIXOL 25 mg COMPRIMIDOS RECUBIERTOS CON PELICULA,Zuclopentixol,Lundbeck Espana S.A.,Comprimido,Marca,Comercializado,1995,13.39,1,25.0,0
+83670,CLOZAPINA AUROVITAS 100 MG COMPRIMIDOS EFG,Clozapina,"Aurovitas Spain, S.A.U.",Comprimido,Genérico,Comercializado,2018,14.17,1,100.0,1
+83669,CLOZAPINA AUROVITAS 200 MG COMPRIMIDOS,Clozapina,"Aurovitas Spain, S.A.U.",Comprimido,Marca,Comercializado,2018,28.35,1,200.0,1
+88018,CLOZAPINA STADA 50 MG COMPRIMIDOS EFG,Clozapina,Laboratorio Stada S.L.,Comprimido,Genérico,Revocado,2022,14.17,0,50.0,1
+91262,DENEPRA 100 MG + 150 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG,Paliperidona,Sandoz Farmaceutica S.A.,Inyectable,Genérico,Autorizado sin lanzar,2026,187.29,0,250.0,2
+91261,DENEPRA 100 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG,Paliperidona,Sandoz Farmaceutica S.A.,Inyectable,Genérico,Autorizado sin lanzar,2026,187.29,0,100.0,2
+91263,DENEPRA 150 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG,Paliperidona,Sandoz Farmaceutica S.A.,Inyectable,Genérico,Autorizado sin lanzar,2026,187.29,0,150.0,2
+91264,DENEPRA 50 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG,Paliperidona,Sandoz Farmaceutica S.A.,Inyectable,Genérico,Autorizado sin lanzar,2026,187.29,0,50.0,2
+91265,DENEPRA 75 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG,Paliperidona,Sandoz Farmaceutica S.A.,Inyectable,Genérico,Autorizado sin lanzar,2026,187.29,0,75.0,2
+86114,DIAZEPAM ARISTO 10 MG COMPRIMIDOS EFG,Diazepam,Aristo Pharma Iberia S.L.,Comprimido,Genérico,Revocado,2021,32.41,0,10.0,0
+86113,DIAZEPAM ARISTO 5 MG COMPRIMIDOS EFG,Diazepam,Aristo Pharma Iberia S.L.,Comprimido,Genérico,Revocado,2021,32.41,0,5.0,0
+48557,DOGMATIL 50 mg/ml SOLUCION INYECTABLE,Sulpirida,Neuraxpharm Spain S.L.U.,Inyectable,Marca,Comercializado,1969,6.18,1,100.0,0
+46584,ETUMINA 40 MG COMPRIMIDOS,Clotiapina,Laboratoires Juvise Pharmaceuticals,Comprimido,Marca,Comercializado,1968,3.89,1,40.0,0
+58343,HALOPERIDOL ESTEVE 10 mg COMPRIMIDOS,Haloperidol,Esteve Pharmaceuticals S.A.,Comprimido,Marca,Comercializado,1994,3.12,1,10.0,0
+58355,HALOPERIDOL ESTEVE 2 mg/ml SOLUCION ORAL,Haloperidol,Esteve Pharmaceuticals S.A.,Solución oral,Marca,Comercializado,1994,2.26,1,2.0,0
+91657,HALOPERIDOL LAINCO 2 MG/ML GOTAS ORALES EN SOLUCION EFG,Haloperidol,Lainco S.A.,Solución oral,Genérico,Autorizado sin lanzar,2026,2.26,0,2.0,0
+55576,HALOPERIDOL PRODES 10 mg COMPRIMIDOS,Haloperidol,Kern Pharma S.L.,Comprimido,Marca,Comercializado,1981,3.12,1,10.0,0
+33488,HALOPERIDOL PRODES 2mg/ml GOTAS ORALES EN SOLUCION,Haloperidol,Kern Pharma S.L.,Solución oral,Marca,Comercializado,1960,2.26,1,2.0,0
+83313,INPALIX 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Paliperidona,Kern Pharma S.L.,Liberación modificada,Genérico,Comercializado,2018,27.58,1,3.0,2
+83314,INPALIX 6 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Paliperidona,Kern Pharma S.L.,Liberación modificada,Genérico,Comercializado,2018,55.17,1,6.0,2
+83315,INPALIX 9 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Paliperidona,Kern Pharma S.L.,Liberación modificada,Genérico,Comercializado,2018,82.75,1,9.0,2
+7395004,INVEGA 3 mg COMPRIMIDOS DE LIBERACION PROLONGADA,Paliperidona,Janssen Cilag S.A.,Liberación modificada,Marca,Autorizado sin lanzar,2007,55.17,0,3.0,2
+7395009,INVEGA 6 mg COMPRIMIDOS DE LIBERACION PROLONGADA,Paliperidona,Janssen Cilag S.A.,Liberación modificada,Marca,Autorizado sin lanzar,2007,55.17,0,6.0,2
+7395014,INVEGA 9 mg COMPRIMIDOS DE LIBERACION PROLONGADA,Paliperidona,Janssen Cilag S.A.,Liberación modificada,Marca,Autorizado sin lanzar,2007,55.17,0,9.0,2
+90369,KETYALIX 25 MG/ML SUSPENSION ORAL,Quetiapina,Italfarmaco S.A.,Solución oral,Marca,Comercializado,2025,6.76,1,25.0,1
+90310,KETYALIX 50 MG COMPRIMIDOS RECUBIERTOS CON PELICULA,Quetiapina,Italfarmaco S.A.,Comprimido,Marca,Autorizado sin lanzar,2025,48.61,0,50.0,1
+42934,LARGACTIL 100 mg COMPRIMIDOS RECUBIERTOS CON PELICULA,Clorpromazina,Neuraxpharm Spain S.L.U.,Comprimido,Marca,Comercializado,1966,1.92,1,100.0,0
+23665,LARGACTIL 25 mg COMPRIMIDOS RECUBIERTOS CON PELICULA,Clorpromazina,Neuraxpharm Spain S.L.U.,Comprimido,Marca,Comercializado,1955,1.51,1,25.0,0
+23661,LARGACTIL 40mg/ml GOTAS ORALES EN SOLUCION,Clorpromazina,Neuraxpharm Spain S.L.U.,Solución oral,Marca,Comercializado,1955,3.65,1,40.0,0
+19622,LARGACTIL 5 mg/ml SOLUCION INYECTABLE,Clorpromazina,Neuraxpharm Spain S.L.U.,Inyectable,Marca,Comercializado,1953,1.58,1,5.0,0
+114913002,"LATUDA 18,5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA",Lurasidona,Angelini Pharma Espana S.L.,Comprimido,Marca,Comercializado,2017,9.46,1,20.0,0
+114913009,LATUDA 37 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA,Lurasidona,Angelini Pharma Espana S.L.,Comprimido,Marca,Comercializado,2017,18.92,1,40.0,0
+114913016,LATUDA 74 MG COMPRIMIDOS RECUBIERTOS CON PELICULA,Lurasidona,Angelini Pharma Espana S.L.,Comprimido,Marca,Comercializado,2017,37.84,1,80.0,0
+59547,LEPONEX 100 mg COMPRIMIDOS,Clozapina,Viatris Pharmaceuticals S.L.,Comprimido,Marca,Comercializado,1993,14.17,0,100.0,1
+90232,LEPONEX 200 MG COMPRIMIDOS,Clozapina,Viatris Pharmaceuticals S.L.,Comprimido,Marca,Comercializado,2025,28.35,1,200.0,1
+59548,LEPONEX 25 mg COMPRIMIDOS,Clozapina,Viatris Pharmaceuticals S.L.,Comprimido,Marca,Comercializado,1993,14.17,0,25.0,1
+91001,LODIXEON 100 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG,Paliperidona,Viatris Pharmaceuticals S.L.,Inyectable,Genérico,Autorizado sin lanzar,2026,187.29,0,100.0,2
+91002,LODIXEON 150 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG,Paliperidona,Viatris Pharmaceuticals S.L.,Inyectable,Genérico,Autorizado sin lanzar,2026,187.29,0,150.0,2
+91673,LODIXEON 175 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG,Paliperidona,Viatris Pharmaceuticals S.L.,Inyectable,Genérico,Autorizado sin lanzar,2026,187.29,0,175.0,2
+91674,LODIXEON 263 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG,Paliperidona,Viatris Pharmaceuticals S.L.,Inyectable,Genérico,Autorizado sin lanzar,2026,187.29,0,263.0,2
+91675,LODIXEON 350 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG,Paliperidona,Viatris Pharmaceuticals S.L.,Inyectable,Genérico,Autorizado sin lanzar,2026,187.29,0,350.0,2
+90999,LODIXEON 50 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG,Paliperidona,Viatris Pharmaceuticals S.L.,Inyectable,Genérico,Autorizado sin lanzar,2026,187.29,0,50.0,2
+91676,LODIXEON 525 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG,Paliperidona,Viatris Pharmaceuticals S.L.,Inyectable,Genérico,Autorizado sin lanzar,2026,187.29,0,525.0,3
+91000,LODIXEON 75 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG,Paliperidona,Viatris Pharmaceuticals S.L.,Inyectable,Genérico,Autorizado sin lanzar,2026,187.29,0,75.0,2
+89812,"LURASIDONA CINFA 18,5 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG",Lurasidona,Laboratorios Cinfa S.A.,Comprimido,Genérico,Comercializado,2024,9.46,1,18.5,0
+89813,LURASIDONA CINFA 37 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG,Lurasidona,Laboratorios Cinfa S.A.,Comprimido,Genérico,Comercializado,2024,18.92,1,37.0,0
+89814,LURASIDONA CINFA 74 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG,Lurasidona,Laboratorios Cinfa S.A.,Comprimido,Genérico,Comercializado,2024,37.84,1,74.0,0
+89729,"LURASIDONA TEVA 18,5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",Lurasidona,Teva Pharma S.L.U.,Comprimido,Genérico,Comercializado,2024,9.46,1,18.5,0
+89730,LURASIDONA TEVA 37 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Lurasidona,Teva Pharma S.L.U.,Comprimido,Genérico,Comercializado,2024,18.92,1,37.0,0
+89731,LURASIDONA TEVA 74 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Lurasidona,Teva Pharma S.L.U.,Comprimido,Genérico,Comercializado,2024,37.84,1,74.0,0
+90571,LUROBRAN 111 MG COMPRIMIDOS RECUBIERTOS CON PELICULA,Lurasidona,Exeltis Healthcare S.L.,Comprimido,Marca,Autorizado sin lanzar,2025,18.92,0,111.0,0
+90572,LUROBRAN 148 MG COMPRIMIDOS RECUBIERTOS CON PELICULA,Lurasidona,Exeltis Healthcare S.L.,Comprimido,Marca,Autorizado sin lanzar,2025,18.92,0,148.0,1
+90575,"LUROBRAN 18,5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",Lurasidona,Exeltis Healthcare S.L.,Comprimido,Genérico,Autorizado sin lanzar,2025,18.92,0,18.5,0
+90574,LUROBRAN 37 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Lurasidona,Exeltis Healthcare S.L.,Comprimido,Genérico,Autorizado sin lanzar,2025,18.92,0,37.0,0
+90573,LUROBRAN 74 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Lurasidona,Exeltis Healthcare S.L.,Comprimido,Genérico,Autorizado sin lanzar,2025,18.92,0,74.0,0
+91436,MENTROVA 1 MG/ML SOLUCION ORAL EFG,Aripiprazol,Atika Pharma S.L.,Solución oral,Genérico,Autorizado sin lanzar,2026,25.27,0,1.0,0
+1241795004,NIAPELF 100 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EFG,Paliperidona,Neuraxpharm Spain S.L.,Inyectable,Genérico,Comercializado,2024,187.29,1,100.0,2
+1241795006,NIAPELF 100 MG +150 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EFG,Paliperidona,Neuraxpharm Spain S.L.,Inyectable,Genérico,Autorizado sin lanzar,2024,187.29,0,250.0,2
+1241795005,NIAPELF 150 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EFG,Paliperidona,Neuraxpharm Spain S.L.,Inyectable,Genérico,Comercializado,2024,262.27,1,150.0,2
+1241795001,NIAPELF 25 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EFG,Paliperidona,Neuraxpharm Spain S.L.,Inyectable,Genérico,Comercializado,2024,52.37,1,25.0,2
+1241795002,NIAPELF 50 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EFG,Paliperidona,Neuraxpharm Spain S.L.,Inyectable,Genérico,Comercializado,2024,104.73,1,50.0,2
+1241795003,NIAPELF 75 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EFG,Paliperidona,Neuraxpharm Spain S.L.,Inyectable,Genérico,Comercializado,2024,152.41,1,75.0,2
+1211621002,OKEDI 100 MG POLVO Y DISOLVENTE PARA SUSPENSION INYECTABLE DE LIBERACION PROLONGADA,Risperidona,Laboratorios Farmaceuticos Rovi S.A.,Inyectable,Marca,Comercializado,2022,703.12,1,100.0,4
+1211621001,OKEDI 75 MG POLVO Y DISOLVENTE PARA SUSPENSION INYECTABLE DE LIBERACION PROLONGADA,Risperidona,Laboratorios Farmaceuticos Rovi S.A.,Inyectable,Marca,Comercializado,2022,539.57,1,75.0,4
+71154,OLANZAPINA ALMUS 10 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Olanzapina,Almus Farmaceutica S.A.U.,Comprimido,Genérico,Comercializado,2009,26.44,0,10.0,0
+71152,OLANZAPINA ALMUS 5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Olanzapina,Almus Farmaceutica S.A.U.,Comprimido,Genérico,Comercializado,2009,26.44,1,5.0,0
+73413,OLANZAPINA ALTER 10 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Laboratorios Alter S.A.,Bucodispersable,Genérico,Comercializado,2011,52.89,0,10.0,0
+68964,OLANZAPINA ALTER 10 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Olanzapina,Laboratorios Alter S.A.,Comprimido,Genérico,Comercializado,2007,52.89,1,10.0,0
+73415,OLANZAPINA ALTER 15 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Laboratorios Alter S.A.,Bucodispersable,Genérico,Comercializado,2011,79.33,1,15.0,0
+68961,"OLANZAPINA ALTER 2,5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",Olanzapina,Laboratorios Alter S.A.,Comprimido,Genérico,Comercializado,2007,13.22,1,2.5,0
+73412,OLANZAPINA ALTER 5 mg COMPRIMIDOS BUCODISPERSABLE EFG,Olanzapina,Laboratorios Alter S.A.,Bucodispersable,Genérico,Comercializado,2011,26.44,1,5.0,0
+68962,OLANZAPINA ALTER 5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Olanzapina,Laboratorios Alter S.A.,Comprimido,Genérico,Comercializado,2007,26.44,1,5.0,0
+10635011,OLANZAPINA APOTEX 10 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Apotex Espana S.L.,Bucodispersable,Genérico,Revocado,2011,52.89,0,10.0,0
+10635007,OLANZAPINA APOTEX 10 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Olanzapina,Apotex Espana S.L.,Comprimido,Genérico,Revocado,2011,105.78,1,10.0,0
+10635012,OLANZAPINA APOTEX 15 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Apotex Espana S.L.,Bucodispersable,Genérico,Revocado,2011,52.89,0,15.0,0
+10635013,OLANZAPINA APOTEX 20 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Apotex Espana S.L.,Bucodispersable,Genérico,Revocado,2011,52.89,0,20.0,0
+10635001,"OLANZAPINA APOTEX 2,5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",Olanzapina,Apotex Espana S.L.,Comprimido,Genérico,Revocado,2011,26.44,0,2.5,0
+10635008,OLANZAPINA APOTEX 5 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Apotex Espana S.L.,Bucodispersable,Genérico,Revocado,2011,52.89,0,5.0,0
+10635002,OLANZAPINA APOTEX 5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Olanzapina,Apotex Espana S.L.,Comprimido,Genérico,Revocado,2011,26.44,1,5.0,0
+10635005,"OLANZAPINA APOTEX 7,5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",Olanzapina,Apotex Espana S.L.,Comprimido,Genérico,Revocado,2011,79.33,1,7.5,0
+68705,OLANZAPINA ARISTO 10 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Olanzapina,Aristo Pharma Iberia S.L.,Comprimido,Genérico,Revocado,2007,52.89,1,10.0,0
+68702,"OLANZAPINA ARISTO 2,5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",Olanzapina,Aristo Pharma Iberia S.L.,Comprimido,Genérico,Revocado,2007,13.22,1,2.5,0
+68703,OLANZAPINA ARISTO 5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Olanzapina,Aristo Pharma Iberia S.L.,Comprimido,Genérico,Revocado,2007,26.44,1,5.0,0
+68704,"OLANZAPINA ARISTO 7,5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",Olanzapina,Aristo Pharma Iberia S.L.,Comprimido,Genérico,Revocado,2007,79.33,1,7.5,0
+81009,OLANZAPINA AUROVITAS 10 MG COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,"Aurovitas Spain, S.A.U.",Bucodispersable,Genérico,Comercializado,2016,52.89,1,10.0,0
+81004,OLANZAPINA AUROVITAS 10 MG COMPRIMIDOS EFG,Olanzapina,"Aurovitas Spain, S.A.U.",Comprimido,Genérico,Comercializado,2016,52.89,1,10.0,0
+81008,OLANZAPINA AUROVITAS 15 MG COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,"Aurovitas Spain, S.A.U.",Bucodispersable,Genérico,Comercializado,2016,79.33,1,15.0,0
+81007,"OLANZAPINA AUROVITAS 2,5 MG COMPRIMIDOS EFG",Olanzapina,"Aurovitas Spain, S.A.U.",Comprimido,Genérico,Comercializado,2016,13.22,1,2.5,0
+81010,OLANZAPINA AUROVITAS 5 MG COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,"Aurovitas Spain, S.A.U.",Bucodispersable,Genérico,Comercializado,2016,26.44,1,5.0,0
+81002,OLANZAPINA AUROVITAS 5 MG COMPRIMIDOS EFG,Olanzapina,"Aurovitas Spain, S.A.U.",Comprimido,Genérico,Comercializado,2016,26.44,1,5.0,0
+81003,"OLANZAPINA AUROVITAS 7,5 MG COMPRIMIDOS EFG",Olanzapina,"Aurovitas Spain, S.A.U.",Comprimido,Genérico,Comercializado,2016,79.33,1,7.5,0
+75834,OLANZAPINA BENEL 10 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Farmalider S.A.,Bucodispersable,Genérico,Autorizado sin lanzar,2012,52.89,1,10.0,0
+75835,OLANZAPINA BENEL 15 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Farmalider S.A.,Bucodispersable,Genérico,Autorizado sin lanzar,2012,79.33,1,15.0,0
+75832,OLANZAPINA BENEL 5 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Farmalider S.A.,Bucodispersable,Genérico,Autorizado sin lanzar,2012,26.44,1,5.0,0
+75740,OLANZAPINA BLUEFISH 10 MG COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Bluefish Pharma S.L.U.,Bucodispersable,Genérico,Comercializado,2013,52.89,1,10.0,0
+75739,OLANZAPINA BLUEFISH 5 MG COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Bluefish Pharma S.L.U.,Bucodispersable,Genérico,Comercializado,2013,26.44,1,5.0,0
+74824,OLANZAPINA CODRAMOL 15 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Farmalider S.A.,Bucodispersable,Genérico,Autorizado sin lanzar,2011,79.33,1,15.0,0
+74827,OLANZAPINA CODRAMOL 5 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Farmalider S.A.,Bucodispersable,Genérico,Autorizado sin lanzar,2011,26.44,1,5.0,0
+74826,OLANZAPINA CODRAMOL10 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Farmalider S.A.,Bucodispersable,Genérico,Autorizado sin lanzar,2011,52.89,1,10.0,0
+71321,OLANZAPINA COMBIX 10 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Laboratorios Combix S.L.U.,Bucodispersable,Genérico,Comercializado,2009,52.89,1,10.0,0
+74166,OLANZAPINA COMBIX 10 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Olanzapina,Laboratorios Combix S.L.U.,Comprimido,Genérico,Comercializado,2011,26.44,0,10.0,0
+71324,OLANZAPINA COMBIX 15 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Laboratorios Combix S.L.U.,Bucodispersable,Genérico,Comercializado,2009,79.33,1,15.0,0
+74949,"OLANZAPINA COMBIX 2,5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",Olanzapina,Laboratorios Combix S.L.U.,Comprimido,Genérico,Comercializado,2011,13.22,1,2.5,0
+71316,OLANZAPINA COMBIX 5 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Laboratorios Combix S.L.U.,Bucodispersable,Genérico,Comercializado,2009,26.44,1,5.0,0
+74164,OLANZAPINA COMBIX 5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Olanzapina,Laboratorios Combix S.L.U.,Comprimido,Genérico,Comercializado,2011,26.44,1,5.0,0
+74165,"OLANZAPINA COMBIX 7,5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",Olanzapina,Laboratorios Combix S.L.U.,Comprimido,Genérico,Comercializado,2011,79.33,1,7.5,0
+68739,OLANZAPINA DARI PHARMA 10 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Olanzapina,Dari Pharma S.L.,Comprimido,Genérico,Comercializado,2007,52.89,1,10.0,0
+68736,"OLANZAPINA DARI PHARMA 2,5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",Olanzapina,Dari Pharma S.L.,Comprimido,Genérico,Comercializado,2007,13.22,1,2.5,0
+68737,OLANZAPINA DARI PHARMA 5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Olanzapina,Dari Pharma S.L.,Comprimido,Genérico,Comercializado,2007,26.44,1,5.0,0
+68738,"OLANZAPINA DARI PHARMA 7,5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",Olanzapina,Dari Pharma S.L.,Comprimido,Genérico,Comercializado,2007,79.33,1,7.5,0
+73684,OLANZAPINA FLAS ARISTO 10 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Aristo Pharma Iberia S.L.,Bucodispersable,Genérico,Revocado,2011,52.89,1,10.0,0
+73685,OLANZAPINA FLAS ARISTO 5 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Aristo Pharma Iberia S.L.,Bucodispersable,Genérico,Revocado,2011,26.44,1,5.0,0
+73682,OLANZAPINA FLAS KERN PHARMA 10 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Kern Pharma S.L.,Bucodispersable,Genérico,Comercializado,2011,52.89,1,10.0,0
+75054,OLANZAPINA FLAS KERN PHARMA 15 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Kern Pharma S.L.,Bucodispersable,Genérico,Comercializado,2011,79.33,1,15.0,0
+75052,OLANZAPINA FLAS KERN PHARMA 20 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Kern Pharma S.L.,Bucodispersable,Genérico,Comercializado,2011,105.78,1,20.0,0
+73680,OLANZAPINA FLAS KERN PHARMA 5 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Kern Pharma S.L.,Bucodispersable,Genérico,Comercializado,2011,26.44,1,5.0,0
+73678,OLANZAPINA FLAS QUALIGEN 10 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Neuraxpharm Spain S.L.U.,Bucodispersable,Genérico,Comercializado,2011,52.89,1,10.0,0
+75102,OLANZAPINA FLAS QUALIGEN 15 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Neuraxpharm Spain S.L.U.,Bucodispersable,Genérico,Comercializado,2011,79.33,1,15.0,0
+75103,OLANZAPINA FLAS QUALIGEN 20 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Neuraxpharm Spain S.L.U.,Bucodispersable,Genérico,Comercializado,2011,105.78,1,20.0,0
+73677,OLANZAPINA FLAS QUALIGEN 5 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Neuraxpharm Spain S.L.U.,Bucodispersable,Genérico,Comercializado,2011,26.44,1,5.0,0
+73694,OLANZAPINA FLAS TARBIS 10 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Tarbis Farma S.L.,Bucodispersable,Genérico,Comercializado,2011,52.89,1,10.0,0
+73692,OLANZAPINA FLAS TARBIS 5 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Tarbis Farma S.L.,Bucodispersable,Genérico,Comercializado,2011,26.44,1,5.0,0
+76553,OLANZAPINA FLAS VIATRIS 10 MG COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Viatris Pharmaceuticals S.L.,Bucodispersable,Genérico,Comercializado,2012,52.89,1,10.0,0
+76554,OLANZAPINA FLAS VIATRIS 15 MG COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Viatris Pharmaceuticals S.L.,Bucodispersable,Genérico,Comercializado,2012,79.33,1,15.0,0
+76552,OLANZAPINA FLAS VIATRIS 5 MG COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Viatris Pharmaceuticals S.L.,Bucodispersable,Genérico,Comercializado,2012,26.44,1,5.0,0
+68680,OLANZAPINA KERN PHARMA 10 mg COMPRIMIDOS EFG,Olanzapina,Kern Pharma S.L.,Comprimido,Genérico,Comercializado,2007,52.89,1,10.0,0
+68677,"OLANZAPINA KERN PHARMA 2,5 mg COMPRIMIDOS EFG",Olanzapina,Kern Pharma S.L.,Comprimido,Genérico,Comercializado,2007,13.22,1,2.5,0
+68678,OLANZAPINA KERN PHARMA 5 mg COMPRIMIDOS EFG,Olanzapina,Kern Pharma S.L.,Comprimido,Genérico,Comercializado,2007,26.44,1,5.0,0
+68679,"OLANZAPINA KERN PHARMA 7,5 mg COMPRIMIDOS EFG",Olanzapina,Kern Pharma S.L.,Comprimido,Genérico,Comercializado,2007,79.33,1,7.5,0
+70677,OLANZAPINA KRKA 10 MG COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Krka Farmaceutica S.L.,Bucodispersable,Genérico,Comercializado,2012,52.89,1,10.0,0
+70678,OLANZAPINA KRKA 10 MG COMPRIMIDOS EFG,Olanzapina,Krka Farmaceutica S.L.,Comprimido,Genérico,Comercializado,2012,52.89,1,10.0,0
+70673,OLANZAPINA KRKA 5 MG COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Krka Farmaceutica S.L.,Bucodispersable,Genérico,Comercializado,2012,26.44,1,5.0,0
+70674,OLANZAPINA KRKA 5 MG COMPRIMIDOS EFG,Olanzapina,Krka Farmaceutica S.L.,Comprimido,Genérico,Comercializado,2012,26.44,1,5.0,0
+71315,OLANZAPINA MABO 10 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Mabo Farma S.A.,Bucodispersable,Genérico,Comercializado,2009,52.89,1,10.0,0
+71335,OLANZAPINA MABO 10 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Olanzapina,Mabo Farma S.A.,Comprimido,Genérico,Comercializado,2009,52.89,1,10.0,0
+71320,OLANZAPINA MABO 15 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Mabo Farma S.A.,Bucodispersable,Genérico,Comercializado,2009,79.33,1,15.0,0
+71331,"OLANZAPINA MABO 2,5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",Olanzapina,Mabo Farma S.A.,Comprimido,Genérico,Comercializado,2009,13.22,1,2.5,0
+71314,OLANZAPINA MABO 5 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Mabo Farma S.A.,Bucodispersable,Genérico,Comercializado,2009,26.44,1,5.0,0
+71333,OLANZAPINA MABO 5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Olanzapina,Mabo Farma S.A.,Comprimido,Genérico,Comercializado,2009,26.44,1,5.0,0
+71334,"OLANZAPINA MABO 7,5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",Olanzapina,Mabo Farma S.A.,Comprimido,Genérico,Comercializado,2009,26.44,0,7.5,0
+75199,OLANZAPINA PENSA 10 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Towa Pharmaceutical S.A.,Bucodispersable,Genérico,Comercializado,2012,52.89,1,10.0,0
+68902,OLANZAPINA PENSA 10 mg COMPRIMIDOS EFG,Olanzapina,Towa Pharmaceutical S.A.,Comprimido,Genérico,Comercializado,2007,52.89,1,10.0,0
+68899,"OLANZAPINA PENSA 2,5 mg COMPRIMIDOS EFG",Olanzapina,Towa Pharmaceutical S.A.,Comprimido,Genérico,Comercializado,2007,13.22,1,2.5,0
+75198,OLANZAPINA PENSA 5 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Towa Pharmaceutical S.A.,Bucodispersable,Genérico,Comercializado,2012,26.44,1,5.0,0
+68900,OLANZAPINA PENSA 5 mg COMPRIMIDOS EFG,Olanzapina,Towa Pharmaceutical S.A.,Comprimido,Genérico,Comercializado,2008,26.44,1,5.0,0
+68901,"OLANZAPINA PENSA 7,5 mg COMPRIMIDOS EFG",Olanzapina,Towa Pharmaceutical S.A.,Comprimido,Genérico,Comercializado,2007,79.33,1,7.5,0
+68735,OLANZAPINA QUALIGEN 10 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Olanzapina,Neuraxpharm Spain S.L.U.,Comprimido,Genérico,Comercializado,2007,52.89,1,10.0,0
+68732,"OLANZAPINA QUALIGEN 2,5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",Olanzapina,Neuraxpharm Spain S.L.U.,Comprimido,Genérico,Comercializado,2007,13.22,1,2.5,0
+68733,OLANZAPINA QUALIGEN 5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Olanzapina,Neuraxpharm Spain S.L.U.,Comprimido,Genérico,Comercializado,2007,26.44,1,5.0,0
+68734,"OLANZAPINA QUALIGEN 7,5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",Olanzapina,Neuraxpharm Spain S.L.U.,Comprimido,Genérico,Comercializado,2007,79.33,1,7.5,0
+73479,OLANZAPINA RATIO 10 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Teva Pharma S.L.U.,Bucodispersable,Genérico,Revocado,2011,52.89,1,10.0,0
+73481,OLANZAPINA RATIO 5 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Teva Pharma S.L.U.,Bucodispersable,Genérico,Revocado,2011,26.44,1,5.0,0
+76434,OLANZAPINA SANOVEL 10 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Olanzapina,Sanovel Holding B.V.,Comprimido,Genérico,Revocado,2012,52.89,1,10.0,0
+76433,OLANZAPINA SANOVEL 5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Olanzapina,Sanovel Holding B.V.,Comprimido,Genérico,Revocado,2012,26.44,1,5.0,0
+76435,OLANZAPINA SANOVEL 7.5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Olanzapina,Sanovel Holding B.V.,Comprimido,Genérico,Revocado,2012,79.33,1,7.5,0
+72159,OLANZAPINA SUN 10 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Sun Pharma Laboratorios S.L.,Bucodispersable,Genérico,Comercializado,2010,52.89,0,10.0,0
+72157,OLANZAPINA SUN 10 mg COMPRIMIDOS EFG,Olanzapina,Sun Pharma Laboratorios S.L.,Comprimido,Genérico,Comercializado,2010,26.44,0,10.0,0
+72154,"OLANZAPINA SUN 2,5 mg COMPRIMIDOS EFG",Olanzapina,Sun Pharma Laboratorios S.L.,Comprimido,Genérico,Comercializado,2010,13.22,1,2.5,0
+72158,OLANZAPINA SUN 5 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Sun Pharma Laboratorios S.L.,Bucodispersable,Genérico,Comercializado,2010,26.44,1,5.0,0
+72155,OLANZAPINA SUN 5 mg COMPRIMIDOS EFG,Olanzapina,Sun Pharma Laboratorios S.L.,Comprimido,Genérico,Comercializado,2010,26.44,1,5.0,0
+72156,"OLANZAPINA SUN 7,5 mg COMPRIMIDOS EFG",Olanzapina,Sun Pharma Laboratorios S.L.,Comprimido,Genérico,Comercializado,2010,79.33,1,7.5,0
+68721,OLANZAPINA TARBIS FARMA 10 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Olanzapina,Tarbis Farma S.L.,Comprimido,Genérico,Comercializado,2007,52.89,1,10.0,0
+68718,"OLANZAPINA TARBIS FARMA 2,5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",Olanzapina,Tarbis Farma S.L.,Comprimido,Genérico,Comercializado,2007,13.22,1,2.5,0
+68719,OLANZAPINA TARBIS FARMA 5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Olanzapina,Tarbis Farma S.L.,Comprimido,Genérico,Comercializado,2007,26.44,1,5.0,0
+68720,"OLANZAPINA TARBIS FARMA 7,5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",Olanzapina,Tarbis Farma S.L.,Comprimido,Genérico,Comercializado,2007,79.33,1,7.5,0
+107427084,OLANZAPINA TEVA 10 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Olanzapina,Teva Pharma S.L.U.,Comprimido,Genérico,Comercializado,2024,52.89,1,10.0,0
+107427031,OLANZAPINA TEVA 15 MG COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Teva Pharma S.L.U.,Bucodispersable,Genérico,Comercializado,2017,79.33,1,15.0,0
+107427035,OLANZAPINA TEVA 20 MG COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Teva Pharma S.L.U.,Bucodispersable,Genérico,Comercializado,2017,105.78,1,20.0,0
+107427001,"OLANZAPINA TEVA 2,5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",Olanzapina,Teva Pharma S.L.U.,Comprimido,Genérico,Comercializado,2024,13.22,1,2.5,0
+107427070,OLANZAPINA TEVA 5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Olanzapina,Teva Pharma S.L.U.,Comprimido,Genérico,Comercializado,2024,26.44,1,5.0,0
+107427080,"OLANZAPINA TEVA 7,5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",Olanzapina,Teva Pharma S.L.U.,Comprimido,Genérico,Comercializado,2024,79.33,1,7.5,0
+73478,OLANZAPINA TEVAGEN 10 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Teva Pharma S.L.U.,Bucodispersable,Genérico,Comercializado,2011,52.89,1,10.0,0
+73455,OLANZAPINA TEVAGEN 10 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Olanzapina,Teva Pharma S.L.U.,Comprimido,Genérico,Revocado,2011,52.89,1,10.0,0
+73458,"OLANZAPINA TEVAGEN 2,5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",Olanzapina,Teva Pharma S.L.U.,Comprimido,Genérico,Revocado,2011,13.22,1,2.5,0
+73482,OLANZAPINA TEVAGEN 5 mg COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Teva Pharma S.L.U.,Bucodispersable,Genérico,Comercializado,2011,26.44,1,5.0,0
+73457,OLANZAPINA TEVAGEN 5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Olanzapina,Teva Pharma S.L.U.,Comprimido,Genérico,Revocado,2011,26.44,1,5.0,0
+73456,"OLANZAPINA TEVAGEN 7,5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",Olanzapina,Teva Pharma S.L.U.,Comprimido,Genérico,Revocado,2011,79.33,1,7.5,0
+73459,OLANZAPINA TEVA-RATIO 10 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Olanzapina,Teva Pharma S.L.U.,Comprimido,Genérico,Revocado,2011,52.89,1,10.0,0
+73461,"OLANZAPINA TEVA-RATIO 2,5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",Olanzapina,Teva Pharma S.L.U.,Comprimido,Genérico,Revocado,2011,13.22,1,2.5,0
+73460,OLANZAPINA TEVA-RATIO 5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Olanzapina,Teva Pharma S.L.U.,Comprimido,Genérico,Revocado,2011,26.44,1,5.0,0
+73462,"OLANZAPINA TEVA-RATIO 7,5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",Olanzapina,Teva Pharma S.L.U.,Comprimido,Genérico,Revocado,2011,79.33,1,7.5,0
+8475021,OLANZAPINA VIATRIS 10 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Olanzapina,Viatris Pharmaceuticals S.L.U.,Comprimido,Genérico,Comercializado,2009,105.78,1,10.0,0
+8475025,OLANZAPINA VIATRIS 15 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Olanzapina,Viatris Pharmaceuticals S.L.U.,Comprimido,Genérico,Autorizado sin lanzar,2009,26.44,0,15.0,0
+8475030,OLANZAPINA VIATRIS 20 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Olanzapina,Viatris Pharmaceuticals S.L.U.,Comprimido,Genérico,Autorizado sin lanzar,2009,26.44,0,20.0,0
+8475001,"OLANZAPINA VIATRIS 2,5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",Olanzapina,Viatris Pharmaceuticals S.L.U.,Comprimido,Genérico,Comercializado,2009,13.22,1,2.5,0
+8475007,OLANZAPINA VIATRIS 5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Olanzapina,Viatris Pharmaceuticals S.L.U.,Comprimido,Genérico,Comercializado,2009,26.44,1,5.0,0
+8475015,"OLANZAPINA VIATRIS 7,5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",Olanzapina,Viatris Pharmaceuticals S.L.U.,Comprimido,Genérico,Comercializado,2009,79.33,1,7.5,0
+76710,OLANZAPINA VIR 10 MG COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Industria Quimica Y Farmaceutica Vir S.A.,Bucodispersable,Genérico,Comercializado,2012,52.89,1,10.0,0
+76711,OLANZAPINA VIR 15 MG COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Industria Quimica Y Farmaceutica Vir S.A.,Bucodispersable,Genérico,Comercializado,2012,79.33,1,15.0,0
+76712,OLANZAPINA VIR 20 MG COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Industria Quimica Y Farmaceutica Vir S.A.,Bucodispersable,Genérico,Comercializado,2012,105.78,1,20.0,0
+76709,OLANZAPINA VIR 5 MG COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Industria Quimica Y Farmaceutica Vir S.A.,Bucodispersable,Genérico,Comercializado,2012,26.44,1,5.0,0
+109592003,OLAZAX DISPERZI 10 MG COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Glenmark Farmaceutica S.L.U,Bucodispersable,Genérico,Comercializado,2016,52.89,1,10.0,0
+109592005,OLAZAX DISPERZI 20 MG COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Glenmark Farmaceutica S.L.U,Bucodispersable,Genérico,Autorizado sin lanzar,2016,52.89,0,20.0,0
+109592001,OLAZAX DISPERZI 5 MG COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Glenmark Farmaceutica S.L.U,Bucodispersable,Genérico,Comercializado,2016,26.44,1,5.0,0
+109592002,"OLAZAX DISPERZI 7,5 MG COMPRIMIDOS BUCODISPERSABLES EFG",Olanzapina,Viso Farmaceutica S.L.U.,Bucodispersable,Genérico,Revocado,2016,52.89,0,7.5,0
+109597004,OLAZAX 15 MG COMPRIMIDOS EFG,Olanzapina,Glenmark Farmaceutica S.L.U,Comprimido,Genérico,Autorizado sin lanzar,2016,26.44,0,15.0,0
+109597005,OLAZAX 20 MG COMPRIMIDOS EFG,Olanzapina,Glenmark Farmaceutica S.L.U,Comprimido,Genérico,Autorizado sin lanzar,2016,26.44,0,20.0,0
+90732,PALBRAN 100 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG,Paliperidona,Exeltis Healthcare S.L.,Inyectable,Genérico,Autorizado sin lanzar,2025,187.29,0,100.0,2
+90728,PALBRAN 150 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG,Paliperidona,Exeltis Healthcare S.L.,Inyectable,Genérico,Autorizado sin lanzar,2025,187.29,0,150.0,2
+90729,PALBRAN 25 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG,Paliperidona,Exeltis Healthcare S.L.,Inyectable,Genérico,Autorizado sin lanzar,2025,187.29,0,25.0,2
+90730,PALBRAN 50 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG,Paliperidona,Exeltis Healthcare S.L.,Inyectable,Genérico,Autorizado sin lanzar,2025,187.29,0,50.0,2
+90731,PALBRAN 75 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG,Paliperidona,Exeltis Healthcare S.L.,Inyectable,Genérico,Autorizado sin lanzar,2025,187.29,0,75.0,2
+83345,PALIPERIDONA ALTER 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Paliperidona,No Procede,Liberación modificada,Genérico,Comercializado,2018,27.58,1,3.0,2
+83346,PALIPERIDONA ALTER 6 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Paliperidona,Laboratorios Alter S.A.,Liberación modificada,Genérico,Comercializado,2018,55.17,1,6.0,2
+83347,PALIPERIDONA ALTER 9 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Paliperidona,Laboratorios Alter S.A.,Liberación modificada,Genérico,Comercializado,2018,82.75,1,9.0,2
+90628,PALIPERIDONA CINFA 100 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG,Paliperidona,Laboratorios Cinfa S.A.,Inyectable,Genérico,Autorizado sin lanzar,2025,187.29,0,100.0,2
+90627,PALIPERIDONA CINFA 100 MG+150 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG,Paliperidona,Laboratorios Cinfa S.A.,Inyectable,Genérico,Autorizado sin lanzar,2025,187.29,0,250.0,2
+90629,PALIPERIDONA CINFA 150 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG,Paliperidona,Laboratorios Cinfa S.A.,Inyectable,Genérico,Autorizado sin lanzar,2025,187.29,0,150.0,2
+90632,PALIPERIDONA CINFA 25 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG,Paliperidona,Laboratorios Cinfa S.A.,Inyectable,Genérico,Autorizado sin lanzar,2025,187.29,0,25.0,2
+90630,PALIPERIDONA CINFA 50 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG,Paliperidona,Laboratorios Cinfa S.A.,Inyectable,Genérico,Autorizado sin lanzar,2025,187.29,0,50.0,2
+90631,PALIPERIDONA CINFA 75 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG,Paliperidona,Laboratorios Cinfa S.A.,Inyectable,Genérico,Autorizado sin lanzar,2025,187.29,0,75.0,2
+86248,PALIPERIDONA RATIOPHARM 25 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EFG,Paliperidona,Laboratorios Farmaceuticos Rovi S.A.,Inyectable,Genérico,Revocado,2021,187.29,0,25.0,2
+83115,PALIPERIDONA RATIOPHARM 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Paliperidona,Teva Pharma S.L.U.,Liberación modificada,Genérico,Comercializado,2018,27.58,1,3.0,2
+83116,PALIPERIDONA RATIOPHARM 6 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Paliperidona,Teva Pharma S.L.U.,Liberación modificada,Genérico,Comercializado,2018,55.17,1,6.0,2
+83117,PALIPERIDONA RATIOPHARM 9 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Paliperidona,Teva Pharma S.L.U.,Liberación modificada,Genérico,Comercializado,2018,82.75,1,9.0,2
+83060,PALIPERIDONA TAD 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Paliperidona,Krka Farmaceutica S.L.,Liberación modificada,Genérico,Comercializado,2018,27.58,1,3.0,2
+83061,PALIPERIDONA TAD 6 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Paliperidona,Krka Farmaceutica S.L.,Liberación modificada,Genérico,Comercializado,2018,55.17,1,6.0,2
+83062,PALIPERIDONA TAD 9 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Paliperidona,Krka Farmaceutica S.L.,Liberación modificada,Genérico,Comercializado,2018,82.75,1,9.0,2
+86050,PALIPERIDONA TEVA 100 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EFG,Paliperidona,Teva Pharma S.L.U.,Inyectable,Genérico,Comercializado,2021,187.29,1,100.0,2
+86051,PALIPERIDONA TEVA 150 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EFG,Paliperidona,Teva Pharma S.L.U.,Inyectable,Genérico,Comercializado,2021,262.27,1,150.0,2
+86052,PALIPERIDONA TEVA 150 MG Y PALIPERIDONA TEVA 100 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EFG,Paliperidona,Teva Pharma S.L.U.,Inyectable,Genérico,Autorizado sin lanzar,2021,187.29,0,250.0,2
+86053,PALIPERIDONA TEVA 25 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EFG,Paliperidona,Teva Pharma S.L.U.,Inyectable,Genérico,Revocado,2021,187.29,0,25.0,2
+86054,PALIPERIDONA TEVA 50 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EFG,Paliperidona,Teva Pharma S.L.U.,Inyectable,Genérico,Autorizado sin lanzar,2021,187.29,0,50.0,2
+86055,PALIPERIDONA TEVA 75 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EFG,Paliperidona,Teva Pharma S.L.U.,Inyectable,Genérico,Comercializado,2021,152.41,1,75.0,2
+83112,PALIPERIDONA TEVA-RATIOPHARM 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Paliperidona,Teva Pharma S.L.U.,Liberación modificada,Genérico,Comercializado,2018,27.58,1,3.0,2
+83113,PALIPERIDONA TEVA-RATIOPHARM 6 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Paliperidona,Teva Pharma S.L.U.,Liberación modificada,Genérico,Comercializado,2018,55.17,1,6.0,2
+83114,PALIPERIDONA TEVA-RATIOPHARM 9 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Paliperidona,Teva Pharma S.L.U.,Liberación modificada,Genérico,Comercializado,2018,82.75,1,9.0,2
+86755,PALMEUX 100 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG,Paliperidona,Advanz Pharma Spain S.L.U.,Inyectable,Genérico,Comercializado,2022,187.29,1,100.0,2
+86754,PALMEUX 150 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG,Paliperidona,Advanz Pharma Spain S.L.U.,Inyectable,Genérico,Comercializado,2022,262.27,1,150.0,2
+86757,PALMEUX 25 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG,Paliperidona,Advanz Pharma Spain S.L.U.,Inyectable,Genérico,Autorizado sin lanzar,2022,187.29,0,25.0,2
+86753,PALMEUX 50 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG,Paliperidona,Advanz Pharma Spain S.L.U.,Inyectable,Genérico,Comercializado,2022,104.73,1,50.0,2
+86756,PALMEUX 75 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG,Paliperidona,Advanz Pharma Spain S.L.U.,Inyectable,Genérico,Comercializado,2022,152.41,1,75.0,2
+83085,PARNIDO 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Paliperidona,Krka Farmaceutica S.L.,Liberación modificada,Genérico,Comercializado,2018,27.58,1,3.0,2
+83086,PARNIDO 6 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Paliperidona,Krka Farmaceutica S.L.,Liberación modificada,Genérico,Comercializado,2018,55.17,1,6.0,2
+83087,PARNIDO 9 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Paliperidona,Krka Farmaceutica S.L.,Liberación modificada,Genérico,Comercializado,2018,82.75,1,9.0,2
+78713,PSICOTRIC PROLONG 150 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Neuraxpharm Spain S.L.,Liberación modificada,Genérico,Comercializado,2014,48.61,1,150.0,1
+78711,PSICOTRIC PROLONG 200 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Neuraxpharm Spain S.L.,Liberación modificada,Genérico,Comercializado,2014,64.82,1,200.0,3
+78712,PSICOTRIC PROLONG 300 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Neuraxpharm Spain S.L.,Liberación modificada,Genérico,Comercializado,2014,97.22,1,300.0,3
+78710,PSICOTRIC PROLONG 400 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Neuraxpharm Spain S.L.,Liberación modificada,Genérico,Comercializado,2014,129.63,1,400.0,3
+78714,PSICOTRIC PROLONG 50 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Neuraxpharm Spain S.L.,Liberación modificada,Genérico,Comercializado,2014,16.2,1,50.0,1
+84969,PSICOTRIC RETARD 600 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Quetiapina,Neuraxpharm Spain S.L.,Liberación modificada,Marca,Comercializado,2020,97.22,1,600.0,3
+70187,PSICOTRIC 100 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Neuraxpharm Spain S.L.U.,Comprimido,Genérico,Comercializado,2008,48.61,0,100.0,1
+84358,PSICOTRIC 150 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Neuraxpharm Spain S.L.U.,Comprimido,Genérico,Comercializado,2019,48.61,1,150.0,1
+70186,PSICOTRIC 200 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Neuraxpharm Spain S.L.U.,Comprimido,Genérico,Comercializado,2008,48.61,0,200.0,1
+70184,PSICOTRIC 25 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Neuraxpharm Spain S.L.U.,Comprimido,Genérico,Comercializado,2008,48.61,0,25.0,1
+70185,PSICOTRIC 300 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Neuraxpharm Spain S.L.U.,Comprimido,Genérico,Comercializado,2008,48.61,0,300.0,3
+84359,PSICOTRIC 400 MG COMPRIMIDOS RECUBIERTOS CON PELICULA,Quetiapina,Neuraxpharm Spain S.L.U.,Comprimido,Marca,Comercializado,2019,129.63,1,400.0,3
+80459,PSICOTRIC 50 MG COMPRIMIDOS RECUBIERTOS CON PELICULA,Quetiapina,Neuraxpharm Spain S.L.U.,Comprimido,Marca,Comercializado,2015,16.2,1,50.0,0
+90209,QUDIX PROLONG 600 MG COMPRIMIDOS DE LIBERACIÓN PROLONGADA,Quetiapina,Adamed Laboratorios S.L.U.,Liberación modificada,Marca,Autorizado sin lanzar,2025,64.82,0,600.0,3
+91077,QUDIX 150 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Adamed Laboratorios S.L.U.,Comprimido,Genérico,Comercializado,2026,48.61,1,150.0,1
+72364,QUENTIAX 100 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Krka Farmaceutica S.L.,Comprimido,Genérico,Comercializado,2012,32.41,1,100.0,1
+72367,QUENTIAX 200 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Krka Farmaceutica S.L.,Comprimido,Genérico,Comercializado,2012,64.82,1,200.0,1
+72361,QUENTIAX 25 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Krka Farmaceutica S.L.,Comprimido,Genérico,Comercializado,2012,2.5,1,25.0,1
+72374,QUENTIAX 300 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Krka Farmaceutica S.L.,Comprimido,Genérico,Comercializado,2012,97.22,1,300.0,3
+69558,QUETIAPINA ALTER 100 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Laboratorios Alter S.A.,Comprimido,Genérico,Comercializado,2008,32.41,1,100.0,1
+83353,QUETIAPINA ALTER 150 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Laboratorios Alter S.A.,Liberación modificada,Genérico,Comercializado,2018,48.61,1,150.0,1
+83354,QUETIAPINA ALTER 200 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Laboratorios Alter S.A.,Liberación modificada,Genérico,Comercializado,2018,64.82,1,200.0,3
+69560,QUETIAPINA ALTER 200 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Laboratorios Alter S.A.,Comprimido,Genérico,Comercializado,2008,64.82,1,200.0,1
+69556,QUETIAPINA ALTER 25 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Laboratorios Alter S.A.,Comprimido,Genérico,Comercializado,2008,2.5,1,25.0,1
+83355,QUETIAPINA ALTER 300 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Laboratorios Alter S.A.,Liberación modificada,Genérico,Comercializado,2018,97.22,1,300.0,3
+69561,QUETIAPINA ALTER 300 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Laboratorios Alter S.A.,Comprimido,Genérico,Comercializado,2008,97.22,1,300.0,3
+83356,QUETIAPINA ALTER 400 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Laboratorios Alter S.A.,Liberación modificada,Genérico,Comercializado,2018,129.63,1,400.0,3
+83357,QUETIAPINA ALTER 50 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Laboratorios Alter S.A.,Liberación modificada,Genérico,Comercializado,2018,64.82,0,50.0,1
+86592,QUETIAPINA ALTER 50 MG COMPRIMIDOS RECUBIERTOS CON PELICULA,Quetiapina,Laboratorios Alter S.A.,Comprimido,Marca,Comercializado,2022,16.2,1,50.0,1
+73072,QUETIAPINA APOTEX 100 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,"Aurovitas Spain, S.A.U.",Comprimido,Genérico,Revocado,2011,32.41,1,100.0,1
+73074,QUETIAPINA APOTEX 200 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,"Aurovitas Spain, S.A.U.",Comprimido,Genérico,Revocado,2011,64.82,1,200.0,1
+73071,QUETIAPINA APOTEX 25 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,"Aurovitas Spain, S.A.U.",Comprimido,Genérico,Revocado,2011,2.5,1,25.0,1
+74444,QUETIAPINA ARISTO 100 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Aristo Pharma Iberia S.L.,Comprimido,Genérico,Revocado,2012,32.41,1,100.0,1
+74446,QUETIAPINA ARISTO 200 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Aristo Pharma Iberia S.L.,Comprimido,Genérico,Revocado,2012,64.82,1,200.0,1
+74447,QUETIAPINA ARISTO 300 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Aristo Pharma Iberia S.L.,Comprimido,Genérico,Revocado,2012,97.22,1,300.0,3
+79604,QUETIAPINA AUROVITAS PHARMA 150 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,"Aurovitas Spain, S.A.U.",Liberación modificada,Genérico,Comercializado,2015,48.61,1,150.0,1
+79601,QUETIAPINA AUROVITAS PHARMA 200 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,"Aurovitas Spain, S.A.U.",Liberación modificada,Genérico,Comercializado,2015,64.82,1,200.0,3
+79602,QUETIAPINA AUROVITAS PHARMA 300 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,"Aurovitas Spain, S.A.U.",Liberación modificada,Genérico,Comercializado,2015,97.22,1,300.0,3
+79603,QUETIAPINA AUROVITAS PHARMA 400 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,"Aurovitas Spain, S.A.U.",Liberación modificada,Genérico,Comercializado,2015,129.63,1,400.0,3
+79606,QUETIAPINA AUROVITAS PHARMA 50 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,"Aurovitas Spain, S.A.U.",Liberación modificada,Genérico,Comercializado,2015,2.7,1,50.0,1
+81373,QUETIAPINA AUROVITAS 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,"Aurovitas Spain, S.A.U.",Comprimido,Genérico,Comercializado,2016,32.41,1,100.0,1
+81372,QUETIAPINA AUROVITAS 200 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,"Aurovitas Spain, S.A.U.",Comprimido,Genérico,Comercializado,2016,64.82,1,200.0,1
+81371,QUETIAPINA AUROVITAS 25 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,"Aurovitas Spain, S.A.U.",Comprimido,Genérico,Comercializado,2016,8.1,1,25.0,1
+81374,QUETIAPINA AUROVITAS 300 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,"Aurovitas Spain, S.A.U.",Comprimido,Genérico,Comercializado,2016,97.22,1,300.0,3
+88013,QUETIAPINA AUROVITAS 50 MG COMPRIMIDOS RECUBIERTOS CON PELICULA,Quetiapina,"Aurovitas Spain, S.A.U.",Comprimido,Marca,Comercializado,2022,16.2,1,50.0,1
+75501,QUETIAPINA CINFA 200 mg COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Laboratorios Cinfa S.A.,Liberación modificada,Genérico,Comercializado,2012,64.82,1,200.0,3
+73976,QUETIAPINA COMBIX 100 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Laboratorios Combix S.L.U.,Comprimido,Genérico,Comercializado,2011,32.41,1,100.0,1
+73984,QUETIAPINA COMBIX 200 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Laboratorios Combix S.L.U.,Comprimido,Genérico,Comercializado,2011,64.82,1,200.0,1
+73974,QUETIAPINA COMBIX 25 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Laboratorios Combix S.L.U.,Comprimido,Genérico,Comercializado,2011,2.5,1,25.0,1
+73981,QUETIAPINA COMBIX 300 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Laboratorios Combix S.L.U.,Comprimido,Genérico,Comercializado,2011,97.22,1,300.0,3
+77317,QUETIAPINA FAIR-MED 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Fairmed Healthcare Gmbh,Comprimido,Genérico,Revocado,2013,48.61,0,100.0,1
+77318,QUETIAPINA FAIR-MED 150 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Fairmed Healthcare Gmbh,Comprimido,Genérico,Revocado,2013,48.61,0,150.0,1
+77319,QUETIAPINA FAIR-MED 200 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Fairmed Healthcare Gmbh,Comprimido,Genérico,Revocado,2013,48.61,0,200.0,1
+77320,QUETIAPINA FAIR-MED 25 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Fairmed Healthcare Gmbh,Comprimido,Genérico,Revocado,2013,48.61,0,25.0,1
+77321,QUETIAPINA FAIR-MED 300 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Fairmed Healthcare Gmbh,Comprimido,Genérico,Revocado,2013,48.61,0,300.0,3
+84434,QUETIAPINA FARMAPROJECTS 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Farmaprojects S.A.U.,Comprimido,Genérico,Comercializado,2019,32.41,1,100.0,1
+84435,QUETIAPINA FARMAPROJECTS 200 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Farmaprojects S.A.U.,Comprimido,Genérico,Comercializado,2019,64.82,1,200.0,1
+84436,QUETIAPINA FARMAPROJECTS 25 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Farmaprojects S.A.U.,Comprimido,Genérico,Comercializado,2019,2.5,1,25.0,1
+84437,QUETIAPINA FARMAPROJECTS 300 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Farmaprojects S.A.U.,Comprimido,Genérico,Comercializado,2019,97.22,1,300.0,3
+91297,QUETIAPINA GOBENS 150 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Laboratorios Normon S.A.,Comprimido,Genérico,Autorizado sin lanzar,2026,48.61,0,150.0,1
+91296,QUETIAPINA GOBENS 400 MG COMPRIMIDOS RECUBIERTOS CON PELICULA,Quetiapina,Laboratorios Normon S.A.,Comprimido,Marca,Autorizado sin lanzar,2026,48.61,0,400.0,3
+85571,QUETIAPINA HEC PHARM 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Hec Pharm Gmbh,Comprimido,Genérico,Revocado,2020,48.61,0,100.0,1
+85572,QUETIAPINA HEC PHARM 150 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Hec Pharm Gmbh,Comprimido,Genérico,Revocado,2020,48.61,0,150.0,1
+85573,QUETIAPINA HEC PHARM 200 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Hec Pharm Gmbh,Comprimido,Genérico,Revocado,2020,48.61,0,200.0,1
+85574,QUETIAPINA HEC PHARM 25 MG COMRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Hec Pharm Gmbh,Comprimido,Genérico,Revocado,2020,48.61,0,25.0,1
+85575,QUETIAPINA HEC PHARM 300 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Hec Pharm Gmbh,Comprimido,Genérico,Revocado,2020,48.61,0,300.0,3
+69636,QUETIAPINA KERN PHARMA 100 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Kern Pharma S.L.,Comprimido,Genérico,Comercializado,2008,32.41,1,100.0,1
+80968,QUETIAPINA KERN PHARMA 150 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Kern Pharma S.L.,Liberación modificada,Genérico,Comercializado,2016,64.82,0,150.0,1
+76953,QUETIAPINA KERN PHARMA 200 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Kern Pharma S.L.,Liberación modificada,Genérico,Autorizado sin lanzar,2013,64.82,0,200.0,3
+69638,QUETIAPINA KERN PHARMA 200 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Kern Pharma S.L.,Comprimido,Genérico,Comercializado,2008,64.82,1,200.0,1
+69635,QUETIAPINA KERN PHARMA 25 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Kern Pharma S.L.,Comprimido,Genérico,Comercializado,2008,48.61,0,25.0,1
+76954,QUETIAPINA KERN PHARMA 300 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Kern Pharma S.L.,Liberación modificada,Genérico,Autorizado sin lanzar,2013,64.82,0,300.0,3
+69639,QUETIAPINA KERN PHARMA 300 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Kern Pharma S.L.,Comprimido,Genérico,Comercializado,2008,97.22,1,300.0,3
+76955,QUETIAPINA KERN PHARMA 400 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Kern Pharma S.L.,Liberación modificada,Genérico,Comercializado,2013,64.82,0,400.0,3
+78245,QUETIAPINA KERN PHARMA 50 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Kern Pharma S.L.,Liberación modificada,Genérico,Comercializado,2013,64.82,0,50.0,1
+86599,QUETIAPINA KERN PHARMA 50 MG COMPRIMIDOS RECUBIERTOS CON PELICULA,Quetiapina,Kern Pharma S.L.,Comprimido,Marca,Comercializado,2022,16.2,1,50.0,1
+80023,QUETIAPINA KRKA 150 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Krka Farmaceutica S.L.,Liberación modificada,Genérico,Comercializado,2015,48.61,1,150.0,1
+80024,QUETIAPINA KRKA 200 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Krka Farmaceutica S.L.,Liberación modificada,Genérico,Comercializado,2015,64.82,1,200.0,3
+80025,QUETIAPINA KRKA 300 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Krka Farmaceutica S.L.,Liberación modificada,Genérico,Comercializado,2015,97.22,1,300.0,3
+83331,QUETIAPINA KRKA 400 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Krka Farmaceutica S.L.,Liberación modificada,Genérico,Comercializado,2018,129.63,1,400.0,3
+80569,QUETIAPINA KRKA 50 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Krka Farmaceutica S.L.,Liberación modificada,Genérico,Comercializado,2016,2.7,1,50.0,1
+84957,QUETIAPINA MABO 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Mabo Farma S.A.,Comprimido,Genérico,Comercializado,2020,32.41,1,100.0,1
+78725,QUETIAPINA MABO 150 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Mabo Farma S.A.,Liberación modificada,Genérico,Comercializado,2014,48.61,1,150.0,1
+78726,QUETIAPINA MABO 200 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Mabo Farma S.A.,Liberación modificada,Genérico,Comercializado,2014,64.82,1,200.0,3
+84958,QUETIAPINA MABO 200 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Mabo Farma S.A.,Comprimido,Genérico,Comercializado,2020,64.82,1,200.0,1
+84959,QUETIAPINA MABO 25 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Mabo Farma S.A.,Comprimido,Genérico,Comercializado,2020,8.1,1,25.0,1
+78728,QUETIAPINA MABO 300 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Mabo Farma S.A.,Liberación modificada,Genérico,Comercializado,2014,97.22,1,300.0,3
+84960,QUETIAPINA MABO 300 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Mabo Farma S.A.,Comprimido,Genérico,Comercializado,2020,97.22,1,300.0,3
+78717,QUETIAPINA MABO 400 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Mabo Farma S.A.,Liberación modificada,Genérico,Comercializado,2014,129.63,1,400.0,3
+78727,QUETIAPINA MABO 50 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Mabo Farma S.A.,Liberación modificada,Genérico,Comercializado,2014,16.2,1,50.0,1
+91299,QUETIAPINA NORMON 150 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Laboratorios Normon S.A.,Comprimido,Genérico,Comercializado,2026,48.61,1,150.0,1
+90311,QUETIAPINA NORMON 50 MG COMPRIMIDOS RECUBIERTOS CON PELICULA,Quetiapina,Laboratorios Normon S.A.,Comprimido,Marca,Comercializado,2025,16.2,1,50.0,1
+73831,QUETIAPINA PENSA 100 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Towa Pharmaceutical S.A.,Comprimido,Genérico,Comercializado,2011,32.41,1,100.0,1
+85768,QUETIAPINA PENSA 150 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Towa Pharmaceutical S.A.,Liberación modificada,Genérico,Comercializado,2021,48.61,1,150.0,1
+85767,QUETIAPINA PENSA 200 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Towa Pharmaceutical S.A.,Liberación modificada,Genérico,Comercializado,2021,64.82,1,200.0,3
+73834,QUETIAPINA PENSA 200 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Towa Pharmaceutical S.A.,Comprimido,Genérico,Comercializado,2011,64.82,1,200.0,1
+73829,QUETIAPINA PENSA 25 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Towa Pharmaceutical S.A.,Comprimido,Genérico,Comercializado,2011,48.61,0,25.0,1
+85764,QUETIAPINA PENSA 300 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Towa Pharmaceutical S.A.,Liberación modificada,Genérico,Comercializado,2021,97.22,1,300.0,3
+73835,QUETIAPINA PENSA 300 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Towa Pharmaceutical S.A.,Comprimido,Genérico,Comercializado,2011,97.22,1,300.0,3
+85765,QUETIAPINA PENSA 400 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Towa Pharmaceutical S.A.,Liberación modificada,Genérico,Comercializado,2021,129.63,1,400.0,3
+85766,QUETIAPINA PENSA 50 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Towa Pharmaceutical S.A.,Liberación modificada,Genérico,Comercializado,2021,16.2,1,50.0,1
+89457,QUETIAPINA PENSA 50 MG COMPRIMIDOS RECUBIERTOS CON PELICULA,Quetiapina,Towa Pharmaceutical S.A.,Comprimido,Marca,Comercializado,2024,16.2,1,50.0,1
+80237,QUETIAPINA PHARMA COMBIX 150 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Laboratorios Combix S.L.U.,Liberación modificada,Genérico,Comercializado,2015,48.61,1,150.0,1
+80239,QUETIAPINA PHARMA COMBIX 200 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Laboratorios Combix S.L.U.,Liberación modificada,Genérico,Comercializado,2015,64.82,1,200.0,3
+80240,QUETIAPINA PHARMA COMBIX 300 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Laboratorios Combix S.L.U.,Liberación modificada,Genérico,Comercializado,2015,97.22,1,300.0,3
+80238,QUETIAPINA PHARMA COMBIX 400 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Laboratorios Combix S.L.U.,Liberación modificada,Genérico,Comercializado,2015,129.63,1,400.0,3
+80236,QUETIAPINA PHARMA COMBIX 50 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Laboratorios Combix S.L.U.,Liberación modificada,Genérico,Comercializado,2015,64.82,0,50.0,1
+91406,QUETIAPINA PHARMATHEN 150 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Pharmathen S.A.,Liberación modificada,Genérico,Autorizado sin lanzar,2026,64.82,0,150.0,1
+91407,QUETIAPINA PHARMATHEN 200 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Pharmathen S.A.,Liberación modificada,Genérico,Autorizado sin lanzar,2026,64.82,0,200.0,3
+91410,QUETIAPINA PHARMATHEN 300 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Pharmathen S.A.,Liberación modificada,Genérico,Autorizado sin lanzar,2026,64.82,0,300.0,3
+91409,QUETIAPINA PHARMATHEN 400 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Pharmathen S.A.,Liberación modificada,Genérico,Autorizado sin lanzar,2026,64.82,0,400.0,3
+91405,QUETIAPINA PHARMATHEN 50 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Pharmathen S.A.,Liberación modificada,Genérico,Autorizado sin lanzar,2026,64.82,0,50.0,1
+91408,QUETIAPINA PHARMATHEN 600 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Quetiapina,Pharmathen S.A.,Liberación modificada,Marca,Autorizado sin lanzar,2026,64.82,0,600.0,3
+83953,QUETIAPINA QUALIGEN FARMA 150 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Neuraxpharm Spain S.L.,Liberación modificada,Genérico,Comercializado,2019,48.61,1,150.0,1
+83949,QUETIAPINA QUALIGEN FARMA 200 MG COMPRIMIDOS DE LIBERACION PROLONGA EFG,Quetiapina,Neuraxpharm Spain S.L.,Liberación modificada,Genérico,Comercializado,2019,64.82,1,200.0,3
+83950,QUETIAPINA QUALIGEN FARMA 300 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Neuraxpharm Spain S.L.,Liberación modificada,Genérico,Comercializado,2019,97.22,1,300.0,3
+83952,QUETIAPINA QUALIGEN FARMA 400 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Neuraxpharm Spain S.L.,Liberación modificada,Genérico,Comercializado,2019,129.63,1,400.0,3
+83951,QUETIAPINA QUALIGEN FARMA 50 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Neuraxpharm Spain S.L.,Liberación modificada,Genérico,Comercializado,2019,16.2,1,50.0,1
+84366,QUETIAPINA QUALIGEN MEDICA 50 MG COMPRIMIDOS RECUBIERTOS CON PELICULA,Quetiapina,Neuraxpharm Spain S.L.U.,Comprimido,Marca,Comercializado,2019,16.2,1,50.0,1
+70178,QUETIAPINA QUALIGEN 100 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Neuraxpharm Spain S.L.U.,Comprimido,Genérico,Comercializado,2008,48.61,0,100.0,1
+78718,QUETIAPINA QUALIGEN 150 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Neuraxpharm Spain S.L.,Liberación modificada,Genérico,Revocado,2014,48.61,1,150.0,1
+84365,QUETIAPINA QUALIGEN 150 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Neuraxpharm Spain S.L.U.,Comprimido,Genérico,Comercializado,2019,48.61,1,150.0,1
+78719,QUETIAPINA QUALIGEN 200 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Neuraxpharm Spain S.L.,Liberación modificada,Genérico,Revocado,2014,64.82,1,200.0,3
+70179,QUETIAPINA QUALIGEN 200 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Neuraxpharm Spain S.L.U.,Comprimido,Genérico,Comercializado,2008,48.61,0,200.0,1
+70177,QUETIAPINA QUALIGEN 25 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Neuraxpharm Spain S.L.U.,Comprimido,Genérico,Comercializado,2008,48.61,0,25.0,1
+78720,QUETIAPINA QUALIGEN 300 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Neuraxpharm Spain S.L.,Liberación modificada,Genérico,Revocado,2014,97.22,1,300.0,3
+70176,QUETIAPINA QUALIGEN 300 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Neuraxpharm Spain S.L.U.,Comprimido,Genérico,Comercializado,2008,48.61,0,300.0,3
+78715,QUETIAPINA QUALIGEN 400 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Neuraxpharm Spain S.L.,Liberación modificada,Genérico,Revocado,2014,129.63,1,400.0,3
+84364,QUETIAPINA QUALIGEN 400 MG COMPRIMIDOS RECUBIERTOS CON PELICULA,Quetiapina,Neuraxpharm Spain S.L.U.,Comprimido,Marca,Comercializado,2019,129.63,1,400.0,3
+78729,QUETIAPINA QUALIGEN 50 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Neuraxpharm Spain S.L.,Liberación modificada,Genérico,Revocado,2014,16.2,1,50.0,1
+84363,QUETIAPINA QUALIGEN 50 MG COMPRIMIDOS RECUBIERTOS CON PELICULA,Quetiapina,Neuraxpharm Spain S.L.U.,Comprimido,Marca,Comercializado,2019,16.2,1,50.0,1
+80335,QUETIAPINA RATIO 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Teva Pharma S.L.U.,Comprimido,Genérico,Autorizado sin lanzar,2015,32.41,1,100.0,1
+80336,QUETIAPINA RATIO 200 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Teva Pharma S.L.U.,Comprimido,Genérico,Autorizado sin lanzar,2015,64.82,1,200.0,1
+80334,QUETIAPINA RATIO 25 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Teva Pharma S.L.U.,Comprimido,Genérico,Autorizado sin lanzar,2015,2.5,1,25.0,1
+80337,QUETIAPINA RATIO 300 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Teva Pharma S.L.U.,Comprimido,Genérico,Autorizado sin lanzar,2015,97.22,1,300.0,3
+82055,QUETIAPINA RATIOPHARM 150 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Teva Pharma S.L.U.,Liberación modificada,Genérico,Revocado,2017,48.61,1,150.0,1
+75505,QUETIAPINA RATIOPHARM 200 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Teva Pharma S.L.U.,Liberación modificada,Genérico,Revocado,2012,64.82,1,200.0,3
+75506,QUETIAPINA RATIOPHARM 300 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Teva Pharma S.L.U.,Liberación modificada,Genérico,Revocado,2012,97.22,1,300.0,3
+75507,QUETIAPINA RATIOPHARM 400 mg COMPRIMIDOS DE LIBERACIÓN PROLONGADA EFG,Quetiapina,Teva Pharma S.L.U.,Liberación modificada,Genérico,Revocado,2012,129.63,1,400.0,3
+75504,QUETIAPINA RATIOPHARM 50 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Teva Pharma S.L.U.,Liberación modificada,Genérico,Revocado,2012,64.82,0,50.0,1
+70181,QUETIAPINA SANDOZ FARMACEUTICA 100 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Sandoz Farmaceutica S.A.,Comprimido,Genérico,Comercializado,2008,48.61,0,100.0,1
+88068,QUETIAPINA SANDOZ 150 MG COMPRIMIDOS DE LIBERACIÓN PROLONGADA EFG,Quetiapina,Sandoz Farmaceutica S.A.,Liberación modificada,Genérico,Autorizado sin lanzar,2022,64.82,0,150.0,1
+88066,QUETIAPINA SANDOZ 200 MG COMPRIMIDOS DE LIBERACIÓN PROLONGADA EFG,Quetiapina,Sandoz Farmaceutica S.A.,Liberación modificada,Genérico,Autorizado sin lanzar,2022,64.82,0,200.0,3
+88067,QUETIAPINA SANDOZ 300 MG COMPRIMIDOS DE LIBERACIÓN PROLONGADA EFG,Quetiapina,Sandoz Farmaceutica S.A.,Liberación modificada,Genérico,Autorizado sin lanzar,2022,64.82,0,300.0,3
+88069,QUETIAPINA SANDOZ 400 MG COMPRIMIDOS DE LIBERACIÓN PROLONGADA EFG,Quetiapina,Sandoz Farmaceutica S.A.,Liberación modificada,Genérico,Autorizado sin lanzar,2022,64.82,0,400.0,3
+88065,QUETIAPINA SANDOZ 50 MG COMPRIMIDOS DE LIBERACIÓN PROLONGADA EFG,Quetiapina,Sandoz Farmaceutica S.A.,Liberación modificada,Genérico,Autorizado sin lanzar,2022,64.82,0,50.0,1
+70197,QUETIAPINA TARBIS 100 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Tarbis Farma S.L.,Comprimido,Genérico,Comercializado,2008,32.41,1,100.0,1
+80243,QUETIAPINA TARBIS 200 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Tarbis Farma S.L.,Liberación modificada,Genérico,Autorizado sin lanzar,2015,64.82,1,200.0,3
+70199,QUETIAPINA TARBIS 200 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Tarbis Farma S.L.,Comprimido,Genérico,Comercializado,2008,64.82,1,200.0,1
+70195,QUETIAPINA TARBIS 25 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Tarbis Farma S.L.,Comprimido,Genérico,Comercializado,2008,2.5,1,25.0,1
+80244,QUETIAPINA TARBIS 300 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Tarbis Farma S.L.,Liberación modificada,Genérico,Autorizado sin lanzar,2015,97.22,1,300.0,3
+70200,QUETIAPINA TARBIS 300 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Tarbis Farma S.L.,Comprimido,Genérico,Comercializado,2008,97.22,1,300.0,3
+80245,QUETIAPINA TARBIS 400 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Tarbis Farma S.L.,Liberación modificada,Genérico,Autorizado sin lanzar,2015,129.63,1,400.0,3
+80241,QUETIAPINA TARBIS 50 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Tarbis Farma S.L.,Liberación modificada,Genérico,Autorizado sin lanzar,2015,16.2,1,50.0,1
+83154,QUETIAPINA TAW 20 MG/ML SUSPENSION ORAL,Quetiapina,Taw Pharma (Ireland) Limited,Solución oral,Genérico,Revocado,2020,6.76,0,20.0,1
+86640,QUETIAPINA TECNIGEN 150 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Tecnimede España Industria Farmaceutica S.A.,Liberación modificada,Genérico,Comercializado,2022,48.61,1,150.0,1
+86641,QUETIAPINA TECNIGEN 200 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Tecnimede España Industria Farmaceutica S.A.,Liberación modificada,Genérico,Comercializado,2022,64.82,1,200.0,3
+86642,QUETIAPINA TECNIGEN 300 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Tecnimede España Industria Farmaceutica S.A.,Liberación modificada,Genérico,Comercializado,2022,97.22,1,300.0,3
+86639,QUETIAPINA TECNIGEN 400 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Tecnimede España Industria Farmaceutica S.A.,Liberación modificada,Genérico,Comercializado,2022,129.63,1,400.0,3
+71129,QUETIAPINA TEVA-RATIO 100 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Teva Pharma S.L.U.,Comprimido,Genérico,Comercializado,2009,32.41,1,100.0,1
+82292,QUETIAPINA TEVA-RATIO 150 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Teva Pharma S.L.U.,Liberación modificada,Genérico,Comercializado,2017,48.61,1,150.0,1
+75280,QUETIAPINA TEVA-RATIO 200 mg COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Teva Pharma S.L.U.,Liberación modificada,Genérico,Comercializado,2012,64.82,1,200.0,3
+71131,QUETIAPINA TEVA-RATIO 200 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Teva Pharma S.L.U.,Comprimido,Genérico,Comercializado,2009,64.82,1,200.0,1
+71128,QUETIAPINA TEVA-RATIO 25 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Teva Pharma S.L.U.,Comprimido,Genérico,Comercializado,2009,2.5,1,25.0,1
+75281,QUETIAPINA TEVA-RATIO 300 mg COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Teva Pharma S.L.U.,Liberación modificada,Genérico,Comercializado,2012,97.22,1,300.0,3
+71132,QUETIAPINA TEVA-RATIO 300 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Teva Pharma S.L.U.,Comprimido,Genérico,Comercializado,2009,97.22,1,300.0,3
+75282,QUETIAPINA TEVA-RATIO 400 mg COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Teva Pharma S.L.U.,Liberación modificada,Genérico,Comercializado,2012,129.63,1,400.0,3
+75279,QUETIAPINA TEVA-RATIO 50 mg COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Teva Pharma S.L.U.,Liberación modificada,Genérico,Comercializado,2012,64.82,0,50.0,1
+88406,QUETIAPINA TEVA-RATIO 50 MG COMPRIMIDOS RECUBIERTOS CON PELICULA,Quetiapina,Teva Pharma S.L.U.,Comprimido,Marca,Comercializado,2022,16.2,1,50.0,1
+91508,QUETIAPINA VIATRIS PHARMACEUTICALS 200 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Viatris Pharmaceuticals S.L.,Liberación modificada,Genérico,Autorizado sin lanzar,2026,64.82,0,200.0,1
+91510,QUETIAPINA VIATRIS PHARMACEUTICALS 300 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Viatris Pharmaceuticals S.L.,Liberación modificada,Genérico,Autorizado sin lanzar,2026,64.82,0,300.0,3
+91509,QUETIAPINA VIATRIS PHARMACEUTICALS 400 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Viatris Pharmaceuticals S.L.,Liberación modificada,Genérico,Autorizado sin lanzar,2026,64.82,0,400.0,3
+91507,QUETIAPINA VIATRIS PHARMACEUTICALS 50 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Viatris Pharmaceuticals S.L.,Liberación modificada,Genérico,Autorizado sin lanzar,2026,64.82,0,50.0,1
+79157,QUETIAPINA VIATRIS 200 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Viatris Pharmaceuticals S.L.,Liberación modificada,Genérico,Comercializado,2015,64.82,1,200.0,3
+79158,QUETIAPINA VIATRIS 300 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Viatris Pharmaceuticals S.L.,Liberación modificada,Genérico,Comercializado,2015,97.22,1,300.0,3
+79159,QUETIAPINA VIATRIS 400 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Viatris Pharmaceuticals S.L.,Liberación modificada,Genérico,Comercializado,2015,129.63,1,400.0,3
+1171209001,"REAGILA 1,5 MG CAPSULAS DURAS",Cariprazina,Casen Recordati S.L.,Cápsula,Marca,Comercializado,2018,65.13,1,1.5,0
+1171209011,REAGILA 3 MG CAPSULAS DURAS,Cariprazina,Casen Recordati S.L.,Cápsula,Marca,Comercializado,2018,65.13,1,3.0,0
+1171209021,"REAGILA 4,5 MG CAPSULAS DURAS",Cariprazina,Casen Recordati S.L.,Cápsula,Marca,Comercializado,2018,65.13,1,4.5,0
+1171209029,REAGILA 6 MG CAPSULAS DURAS,Cariprazina,Casen Recordati S.L.,Cápsula,Marca,Comercializado,2018,65.13,1,6.0,0
+84797,REVELZINE FLAS 10 MG COMPRIMIDOS BUCODISPERSABLES EFG,Aripiprazol,Laboratorio Stada S.L.,Bucodispersable,Genérico,Revocado,2020,70.76,0,10.0,0
+84798,REVELZINE FLAS 15 MG COMPRIMIDOS BUCODISPERSABLES EFG,Aripiprazol,Laboratorio Stada S.L.,Bucodispersable,Genérico,Revocado,2020,70.76,0,15.0,0
+72918,RISPERIDONA ALTER 1 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Laboratorios Alter S.A.,Comprimido,Genérico,Comercializado,2010,2.73,1,1.0,0
+72919,RISPERIDONA ALTER 3 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Laboratorios Alter S.A.,Comprimido,Genérico,Comercializado,2010,8.2,1,3.0,0
+72920,RISPERIDONA ALTER 6 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Laboratorios Alter S.A.,Comprimido,Genérico,Comercializado,2010,24.59,1,6.0,0
+67168,RISPERIDONA ARISTO 1 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Aristo Pharma Iberia S.L.,Comprimido,Genérico,Revocado,2005,2.73,1,1.0,0
+68936,RISPERIDONA ARISTO 1 MG/ML SOLUCION ORAL EFG,Risperidona,Aristo Pharma Iberia S.L.,Solución oral,Genérico,Revocado,2007,13.66,1,1.0,0
+67169,RISPERIDONA ARISTO 3 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Aristo Pharma Iberia S.L.,Comprimido,Genérico,Revocado,2005,8.2,1,3.0,0
+67170,RISPERIDONA ARISTO 6 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Aristo Pharma Iberia S.L.,Comprimido,Genérico,Revocado,2005,24.59,1,6.0,0
+69623,RISPERIDONA AUROVITAS SPAIN 1 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,"Aurovitas Spain, S.A.U.",Comprimido,Genérico,Revocado,2008,2.75,1,1.0,0
+69625,RISPERIDONA AUROVITAS SPAIN 3 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,"Aurovitas Spain, S.A.U.",Comprimido,Genérico,Revocado,2008,8.23,1,3.0,0
+82459,RISPERIDONA AUROVITAS 1 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,"Aurovitas Spain, S.A.U.",Comprimido,Genérico,Comercializado,2018,2.73,1,1.0,0
+81426,RISPERIDONA AUROVITAS 1 MG/ML SOLUCION ORAL EFG,Risperidona,"Aurovitas Spain, S.A.U.",Solución oral,Genérico,Comercializado,2016,13.66,1,1.0,0
+82460,RISPERIDONA AUROVITAS 3 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,"Aurovitas Spain, S.A.U.",Comprimido,Genérico,Comercializado,2018,8.2,1,3.0,0
+70226,RISPERIDONA CODRAMOL 1 mg/ml SOLUCION ORAL EFG,Risperidona,Farmalider S.A.,Solución oral,Genérico,Comercializado,2008,13.66,0,1.0,0
+67624,RISPERIDONA FARMALIDER 1 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Farmalider S.A.,Comprimido,Genérico,Autorizado sin lanzar,2006,2.73,1,1.0,0
+67623,RISPERIDONA FARMALIDER 3 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Farmalider S.A.,Comprimido,Genérico,Autorizado sin lanzar,2006,8.2,1,3.0,0
+67625,RISPERIDONA FARMALIDER 6 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Farmalider S.A.,Comprimido,Genérico,Autorizado sin lanzar,2006,24.59,1,6.0,0
+71094,RISPERIDONA FLAS KRKA 0.5 mg COMPRIMIDOS BUCODISPERSABLES EFG,Risperidona,Krka Farmaceutica S.L.,Bucodispersable,Genérico,Comercializado,2012,2.5,1,0.5,0
+71095,RISPERIDONA FLAS KRKA 1 mg COMPRIMIDOS BUCODISPERSABLES EFG,Risperidona,Krka Farmaceutica S.L.,Bucodispersable,Genérico,Comercializado,2012,3.82,1,1.0,0
+71096,RISPERIDONA FLAS KRKA 2 mg COMPRIMIDOS BUCODISPERSABLES EFG,Risperidona,Krka Farmaceutica S.L.,Bucodispersable,Genérico,Comercializado,2012,7.65,1,2.0,0
+68773,"RISPERIDONA FLAS TEVA-RATIOPHARM 0,5 mg COMPRIMIDOS BUCODISPERSABLES EFG",Risperidona,Teva Pharma S.L.U.,Bucodispersable,Genérico,Comercializado,2007,3.82,0,0.5,0
+68771,RISPERIDONA FLAS TEVA-RATIOPHARM 1 mg COMPRIMIDOS BUCODISPERSABLES EFG,Risperidona,Teva Pharma S.L.U.,Bucodispersable,Genérico,Comercializado,2007,3.82,0,1.0,0
+68772,RISPERIDONA FLAS TEVA-RATIOPHARM 2 mg COMPRIMIDOS BUCODISPERSABLES EFG,Risperidona,Teva Pharma S.L.U.,Bucodispersable,Genérico,Comercializado,2007,3.82,0,2.0,0
+89038,"RISPERIDONA GRINDEKS 0,5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",Risperidona,Grindeks Kalceks Espana S.L.,Comprimido,Genérico,Autorizado sin lanzar,2023,8.2,0,0.5,0
+89039,RISPERIDONA GRINDEKS 1 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Grindeks Kalceks Espana S.L.,Comprimido,Genérico,Comercializado,2023,8.2,0,1.0,0
+89040,RISPERIDONA GRINDEKS 2 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Grindeks Kalceks Espana S.L.,Comprimido,Genérico,Comercializado,2023,8.2,0,2.0,0
+89041,RISPERIDONA GRINDEKS 3 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Grindeks Kalceks Espana S.L.,Comprimido,Genérico,Comercializado,2023,8.2,0,3.0,0
+89042,RISPERIDONA GRINDEKS 4 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Grindeks Kalceks Espana S.L.,Comprimido,Genérico,Autorizado sin lanzar,2023,8.2,0,4.0,0
+89043,RISPERIDONA GRINDEKS 6 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Grindeks Kalceks Espana S.L.,Comprimido,Genérico,Comercializado,2023,8.2,0,6.0,0
+67005,RISPERIDONA KERN PHARMA 1 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Kern Pharma S.L.,Comprimido,Genérico,Comercializado,2005,8.2,0,1.0,0
+68806,RISPERIDONA KERN PHARMA 1 mg/ml SOLUCION ORAL EFG,Risperidona,Kern Pharma S.L.,Solución oral,Genérico,Comercializado,2007,13.66,1,1.0,0
+67003,RISPERIDONA KERN PHARMA 3 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Kern Pharma S.L.,Comprimido,Genérico,Comercializado,2005,8.2,0,3.0,0
+67004,RISPERIDONA KERN PHARMA 6 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Kern Pharma S.L.,Comprimido,Genérico,Comercializado,2005,8.2,0,6.0,0
+71088,RISPERIDONA KRKA 0.5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA,Risperidona,Krka Farmaceutica S.L.,Comprimido,Marca,Comercializado,2016,8.2,0,0.5,0
+71089,RISPERIDONA KRKA 1 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Krka Farmaceutica S.L.,Comprimido,Genérico,Comercializado,2016,8.2,0,1.0,0
+71090,RISPERIDONA KRKA 2 MG COMPRIMIDOS RECUBIERTOS CON PELICULA,Risperidona,Krka Farmaceutica S.L.,Comprimido,Marca,Comercializado,2016,8.2,0,2.0,0
+71091,RISPERIDONA KRKA 3 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Krka Farmaceutica S.L.,Comprimido,Genérico,Comercializado,2016,8.2,0,3.0,0
+71092,RISPERIDONA KRKA 4 MG COMPRIMIDOS RECUBIERTOS CON PELICULA,Risperidona,Krka Farmaceutica S.L.,Comprimido,Marca,Revocado,2016,8.2,0,4.0,0
+71093,RISPERIDONA KRKA 6 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Krka Farmaceutica S.L.,Comprimido,Genérico,Revocado,2016,8.2,0,6.0,0
+68765,RISPERIDONA MABO 1 mg/ml SOLUCION ORAL EFG,Risperidona,Mabo Farma S.A.,Solución oral,Genérico,Revocado,2007,13.69,1,1.0,0
+66591,RISPERIDONA QUALIGEN 1 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Neuraxpharm Spain S.L.U.,Comprimido,Genérico,Comercializado,2005,2.73,1,1.0,0
+66596,RISPERIDONA QUALIGEN 3 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Neuraxpharm Spain S.L.U.,Comprimido,Genérico,Comercializado,2005,8.2,1,3.0,0
+66595,RISPERIDONA QUALIGEN 6 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Neuraxpharm Spain S.L.U.,Comprimido,Genérico,Comercializado,2005,24.59,1,6.0,0
+80209,RISPERIDONA RATIO 1 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Teva Pharma S.L.U.,Comprimido,Genérico,Revocado,2015,8.2,0,1.0,0
+80210,RISPERIDONA RATIO 3 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Teva Pharma S.L.U.,Comprimido,Genérico,Revocado,2015,8.2,0,3.0,0
+80211,RISPERIDONA RATIO 6 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Teva Pharma S.L.U.,Comprimido,Genérico,Revocado,2015,8.2,0,6.0,0
+78234,RISPERIDONA TARBIS 1MG/ML SOLUCION ORAL EFG,Risperidona,Tarbis Farma S.L.,Solución oral,Genérico,Autorizado sin lanzar,2013,13.66,1,1.0,0
+69514,RISPERIDONA TEVA 1 mg/ml SOLUCION ORAL EFG,Risperidona,Teva Pharma S.L.U.,Solución oral,Genérico,Comercializado,2007,13.66,1,1.0,0
+85706,RISPERIDONA TEVA 25 MG POLVO Y DISOLVENTE PARA SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EFG,Risperidona,Teva Pharma S.L.U.,Inyectable,Genérico,Comercializado,2021,69.14,1,25.0,2
+85707,"RISPERIDONA TEVA 37,5 MG POLVO Y DISOLVENTE PARA SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EFG",Risperidona,Teva Pharma S.L.U.,Inyectable,Genérico,Comercializado,2021,103.7,1,37.5,2
+85708,RISPERIDONA TEVA 50 MG POLVO Y DISOLVENTE PARA SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EFG,Risperidona,Teva Pharma S.L.U.,Inyectable,Genérico,Comercializado,2021,138.27,1,50.0,2
+69509,RISPERIDONA TEVA-RATIO 1 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Teva Pharma S.L.U.,Comprimido,Genérico,Comercializado,2007,8.2,0,1.0,0
+69508,RISPERIDONA TEVA-RATIO 3 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Teva Pharma S.L.U.,Comprimido,Genérico,Comercializado,2007,8.2,0,3.0,0
+69507,RISPERIDONA TEVA-RATIO 6 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Teva Pharma S.L.U.,Comprimido,Genérico,Comercializado,2007,8.2,0,6.0,0
+71472,"RISPERIDONA VIATRIS 0,5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",Risperidona,Viatris Pharmaceuticals S.L.,Comprimido,Genérico,Comercializado,2011,2.5,1,0.5,0
+71473,RISPERIDONA VIATRIS 1 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Viatris Pharmaceuticals S.L.,Comprimido,Genérico,Comercializado,2011,8.2,1,1.0,0
+69553,RISPERIDONA VIATRIS 1 MG/ML SOLUCION ORAL EFG,Risperidona,Viatris Pharmaceuticals S.L.,Solución oral,Genérico,Comercializado,2008,13.66,1,1.0,0
+71474,RISPERIDONA VIATRIS 2 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Viatris Pharmaceuticals S.L.,Comprimido,Genérico,Comercializado,2011,16.39,1,2.0,0
+71475,RISPERIDONA VIATRIS 3 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Viatris Pharmaceuticals S.L.,Comprimido,Genérico,Comercializado,2011,24.59,1,3.0,0
+71476,RISPERIDONA VIATRIS 4 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Viatris Pharmaceuticals S.L.,Comprimido,Genérico,Comercializado,2011,15.3,1,4.0,0
+70811,RISPERIDONA VIATRIS 6 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Viatris Pharmaceuticals S.L.,Comprimido,Genérico,Comercializado,2011,24.59,1,6.0,0
+66743,RISPERIDONA WINADOL 1 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Farmalider S.A.,Comprimido,Genérico,Autorizado sin lanzar,2005,2.73,1,1.0,0
+66736,RISPERIDONA WINADOL 3 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Farmalider S.A.,Comprimido,Genérico,Autorizado sin lanzar,2005,8.2,1,3.0,0
+66735,RISPERIDONA WINADOL 6 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Risperidona,Farmalider S.A.,Comprimido,Genérico,Autorizado sin lanzar,2005,24.59,1,6.0,0
+83361,ROCOZ PROLONG 150 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Laboratorios Alter S.A.,Liberación modificada,Genérico,Comercializado,2018,48.61,1,150.0,1
+83362,ROCOZ PROLONG 200 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Laboratorios Alter S.A.,Liberación modificada,Genérico,Comercializado,2018,64.82,1,200.0,3
+83363,ROCOZ PROLONG 300 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Laboratorios Alter S.A.,Liberación modificada,Genérico,Comercializado,2018,97.22,1,300.0,3
+83366,ROCOZ PROLONG 400 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Laboratorios Alter S.A.,Liberación modificada,Genérico,Comercializado,2018,129.63,1,400.0,3
+83364,ROCOZ PROLONG 50 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Laboratorios Alter S.A.,Liberación modificada,Genérico,Comercializado,2018,64.82,0,50.0,1
+69672,ROCOZ 100 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Laboratorios Alter S.A.,Comprimido,Genérico,Comercializado,2008,32.41,1,100.0,1
+69674,ROCOZ 200 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Laboratorios Alter S.A.,Comprimido,Genérico,Comercializado,2008,64.82,1,200.0,1
+69671,ROCOZ 25 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Laboratorios Alter S.A.,Comprimido,Genérico,Comercializado,2008,48.61,0,25.0,1
+69675,ROCOZ 300 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Quetiapina,Laboratorios Alter S.A.,Comprimido,Genérico,Comercializado,2008,97.22,1,300.0,3
+86593,ROCOZ 50 MG COMPRIMIDOS RECUBIERTOS CON PELICULA,Quetiapina,Laboratorios Alter S.A.,Comprimido,Marca,Comercializado,2022,16.2,1,50.0,1
+1181294002,"RXULTI 0,5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA",Brexpiprazol,Otsuka Pharmaceutical S.A.,Comprimido,Marca,Comercializado,2025,43.48,1,0.5,0
+1181294003,RXULTI 1 MG COMPRIMIDOS RECUBIERTOS CON PELICULA,Brexpiprazol,Otsuka Pharmaceutical S.A.,Comprimido,Marca,Comercializado,2019,15.53,1,1.0,0
+1181294005,RXULTI 2 MG COMPRIMIDOS RECUBIERTOS CON PELICULA,Brexpiprazol,Otsuka Pharmaceutical S.A.,Comprimido,Marca,Comercializado,2019,43.48,1,2.0,0
+1181294006,"RXULTI 3 MG COMPRIMIDOS RECUBIERTOS CON PELICULA,",Brexpiprazol,Otsuka Pharmaceutical S.A.,Comprimido,Marca,Comercializado,2019,43.48,1,3.0,0
+1181294007,RXULTI 4 MG COMPRIMIDOS RECUBIERTOS CON PELICULA,Brexpiprazol,Otsuka Pharmaceutical S.A.,Comprimido,Marca,Comercializado,2019,43.48,1,4.0,0
+61584,SERDOLECT 12 mg COMPRIMIDOS RECUBIERTOS CON PELICULA,Sertindol,Lundbeck Espana S.A.,Comprimido,Marca,Comercializado,1997,114.44,1,12.0,0
+61585,SERDOLECT 16 mg COMPRIMIDOS RECUBIERTOS CON PELICULA,Sertindol,Lundbeck Espana S.A.,Comprimido,Marca,Comercializado,1997,140.86,1,16.0,0
+61586,SERDOLECT 20 mg COMPRIMIDOS RECUBIERTOS CON PELICULA,Sertindol,Lundbeck Espana S.A.,Comprimido,Marca,Comercializado,1997,155.66,1,20.0,0
+61582,SERDOLECT 4 mg COMPRIMIDOS RECUBIERTOS CON PELICULA,Sertindol,Lundbeck Espana S.A.,Comprimido,Marca,Comercializado,1997,58.29,1,4.0,0
+70859,SEROQUEL PROLONG 150 mg COMPRIMIDOS DE LIBERACION PROLONGADA,Quetiapina,Laboratorios Rubio S.A.,Liberación modificada,Marca,Comercializado,2009,48.61,1,150.0,1
+69646,SEROQUEL PROLONG 200 mg COMPRIMIDOS DE LIBERACION PROLONGADA,Quetiapina,Laboratorios Rubio S.A.,Liberación modificada,Marca,Comercializado,2008,64.82,1,200.0,3
+69647,SEROQUEL PROLONG 300 mg COMPRIMIDOS DE LIBERACION PROLONGADA,Quetiapina,Laboratorios Rubio S.A.,Liberación modificada,Marca,Comercializado,2008,97.22,1,300.0,3
+69648,SEROQUEL PROLONG 400 mg COMPRIMIDOS DE LIBERACION PROLONGADA,Quetiapina,Laboratorios Rubio S.A.,Liberación modificada,Marca,Comercializado,2008,129.63,1,400.0,3
+69645,SEROQUEL PROLONG 50 mg COMPRIMIDOS DE LIBERACION PROLONGADA,Quetiapina,Laboratorios Rubio S.A.,Liberación modificada,Marca,Comercializado,2008,2.7,1,50.0,1
+63055,SEROQUEL 100 mg COMPRIMIDOS RECUBIERTOS CON PELICULA,Quetiapina,Laboratorios Rubio S.A.,Comprimido,Marca,Comercializado,2000,32.41,1,100.0,1
+63056,SEROQUEL 200 mg COMPRIMIDOS RECUBIERTOS CON PELICULA,Quetiapina,Laboratorios Rubio S.A.,Comprimido,Marca,Comercializado,2000,64.82,1,200.0,1
+63054,SEROQUEL 25 mg COMPRIMIDOS RECUBIERTOS CON PELICULA,Quetiapina,Laboratorios Rubio S.A.,Comprimido,Marca,Comercializado,2000,48.61,0,25.0,1
+64436,SEROQUEL 300 mg COMPRIMIDOS RECUBIERTOS CON PELICULA,Quetiapina,Laboratorios Rubio S.A.,Comprimido,Marca,Comercializado,2001,97.22,1,300.0,3
+84882,SILESTO 150 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Laboratorio Stada S.L.,Liberación modificada,Genérico,Revocado,2020,64.82,0,150.0,1
+84881,SILESTO 200 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Laboratorio Stada S.L.,Liberación modificada,Genérico,Revocado,2020,64.82,0,200.0,3
+84880,SILESTO 300 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Laboratorio Stada S.L.,Liberación modificada,Genérico,Revocado,2020,64.82,0,300.0,3
+84879,SILESTO 400 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Laboratorio Stada S.L.,Liberación modificada,Genérico,Revocado,2020,64.82,0,400.0,3
+84878,SILESTO 50 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG,Quetiapina,Laboratorio Stada S.L.,Liberación modificada,Genérico,Revocado,2020,64.82,0,50.0,1
+44275,SINOGAN 100 mg COMPRIMIDOS RECUBIERTOS CON PELÍCULA,Levomepromazina,Neuraxpharm Spain S.L.U.,Comprimido,Marca,Comercializado,1967,2.26,1,100.0,0
+32262,SINOGAN 25 mg / ml SOLUCION INYECTABLE,Levomepromazina,Neuraxpharm Spain S.L.U.,Inyectable,Marca,Comercializado,1959,2.83,1,25.0,0
+32263,SINOGAN 25 mg COMPRIMIDOS RECUBIERTOS CON PELÍCULA,Levomepromazina,Neuraxpharm Spain S.L.U.,Comprimido,Marca,Comercializado,1959,1.64,1,25.0,0
+38211,SINOGAN 40 mg/ml GOTAS ORALES EN SOLUCION,Levomepromazina,Neuraxpharm Spain S.L.U.,Solución oral,Marca,Comercializado,1962,3.65,1,40.0,0
+63994,SOLIAN 100 mg COMPRIMIDOS,Amisulprida,Sanofi Aventis S.A.,Comprimido,Marca,Comercializado,2001,19.94,1,100.0,0
+65991,SOLIAN 100 mg/ml SOLUCION ORAL,Amisulprida,Sanofi Aventis S.A.,Solución oral,Marca,Comercializado,2004,19.94,1,100.0,0
+63995,SOLIAN 200 mg COMPRIMIDOS,Amisulprida,Sanofi Aventis S.A.,Comprimido,Marca,Comercializado,2001,39.87,1,200.0,0
+63996,SOLIAN 400 mg COMPRIMIDOS RECUBIERTOS CON PELICULA,Amisulprida,Sanofi Aventis S.A.,Comprimido,Marca,Comercializado,2001,39.87,1,400.0,3
+79368,XERANA 15 MG COMPRIMIDOS EFG,Aripiprazol,Laboratorio Stada S.L.,Comprimido,Genérico,Revocado,2014,71.84,1,15.0,0
+79369,XERANA 30 MG COMPRIMIDOS EFG,Aripiprazol,Laboratorio Stada S.L.,Comprimido,Genérico,Revocado,2014,47.18,0,30.0,0
+7415045,ZALASTA 10 MG COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Krka Farmaceutica S.L.,Bucodispersable,Genérico,Autorizado sin lanzar,2012,52.89,0,10.0,0
+7415020,ZALASTA 10 MG COMPRIMIDOS EFG,Olanzapina,Krka Farmaceutica S.L.,Comprimido,Genérico,Autorizado sin lanzar,2012,26.44,0,10.0,0
+7415048,ZALASTA 15 MG COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Krka Farmaceutica S.L.,Bucodispersable,Genérico,Comercializado,2012,79.33,1,15.0,0
+7415053,ZALASTA 20 MG COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Krka Farmaceutica S.L.,Bucodispersable,Genérico,Comercializado,2012,105.78,1,20.0,0
+7415002,ZALASTA 2.5 MG COMPRIMIDOS EFG,Olanzapina,Krka Farmaceutica S.L.,Comprimido,Genérico,Comercializado,2012,13.22,1,2.5,0
+7415033,ZALASTA 5 MG COMPRIMIDOS BUCODISPERSABLES EFG,Olanzapina,Krka Farmaceutica S.L.,Bucodispersable,Genérico,Autorizado sin lanzar,2012,52.89,0,5.0,0
+7415007,ZALASTA 5 MG COMPRIMIDOS EFG,Olanzapina,Krka Farmaceutica S.L.,Comprimido,Genérico,Autorizado sin lanzar,2012,26.44,1,5.0,0
+7415014,ZALASTA 7.5 MG COMPRIMIDOS EFG,Olanzapina,Krka Farmaceutica S.L.,Comprimido,Genérico,Autorizado sin lanzar,2012,79.33,1,7.5,0
+64851,ZELDOX 20 mg CAPSULAS DURAS,Ziprasidona,Viatris Pharmaceuticals S.L.,Cápsula,Marca,Comercializado,2002,32.83,1,20.0,0
+64855,ZELDOX 20 MG/ML POLVO PARA SOLUCION INYECTABLE,Ziprasidona,Viatris Pharmaceuticals S.L.,Inyectable,Marca,Comercializado,2002,21.98,1,20.0,0
+64852,ZELDOX 40 mg CAPSULAS DURAS,Ziprasidona,Viatris Pharmaceuticals S.L.,Cápsula,Marca,Comercializado,2002,16.42,1,40.0,0
+64853,ZELDOX 60 mg CAPSULAS DURAS,Ziprasidona,Viatris Pharmaceuticals S.L.,Cápsula,Marca,Comercializado,2002,98.49,1,60.0,0
+64854,ZELDOX 80 mg CAPSULAS DURAS,Ziprasidona,Viatris Pharmaceuticals S.L.,Cápsula,Marca,Comercializado,2002,131.32,1,80.0,0
+90614,ZENAXEL 25 MG/ML SUSPENSION ORAL,Quetiapina,Exeltis Healthcare S.L.,Solución oral,Marca,Autorizado sin lanzar,2025,6.76,0,25.0,1
+83770,ZIPRASIDONA AUROVITAS 20 MG CAPSULAS DURAS EFG,Ziprasidona,"Aurovitas Spain, S.A.U.",Cápsula,Genérico,Comercializado,2019,32.83,1,20.0,0
+83771,ZIPRASIDONA AUROVITAS 40 MG CAPSULAS DURAS EFG,Ziprasidona,"Aurovitas Spain, S.A.U.",Cápsula,Genérico,Comercializado,2019,65.66,1,40.0,0
+83772,ZIPRASIDONA AUROVITAS 60 MG CAPSULAS DURAS EFG,Ziprasidona,"Aurovitas Spain, S.A.U.",Cápsula,Genérico,Comercializado,2019,98.49,1,60.0,0
+83773,ZIPRASIDONA AUROVITAS 80 MG CAPSULAS DURAS EFG,Ziprasidona,"Aurovitas Spain, S.A.U.",Cápsula,Genérico,Comercializado,2019,131.32,1,80.0,0
+76643,ZIPRASIDONA KRKA 20 MG CAPSULAS DURAS EFG,Ziprasidona,Krka Farmaceutica S.L.,Cápsula,Genérico,Comercializado,2013,32.83,1,20.0,0
+76644,ZIPRASIDONA KRKA 40 MG CAPSULAS DURAS EFG,Ziprasidona,Krka Farmaceutica S.L.,Cápsula,Genérico,Comercializado,2013,98.49,0,40.0,0
+76646,ZIPRASIDONA KRKA 60 MG CAPSULAS DURAS EFG,Ziprasidona,Krka Farmaceutica S.L.,Cápsula,Genérico,Comercializado,2013,98.49,1,60.0,0
+76645,ZIPRASIDONA KRKA 80 MG CAPSULAS DURAS EFG,Ziprasidona,Krka Farmaceutica S.L.,Cápsula,Genérico,Comercializado,2013,131.32,1,80.0,0
+76544,ZIPRASIDONA SANDOZ 80 MG CAPSULAS DURAS EFG,Ziprasidona,Sandoz Farmaceutica S.A.,Cápsula,Genérico,Comercializado,2012,131.32,1,80.0,0
+75399,ZIPRASIDONA VIATRIS 20 mg CAPSULAS DURAS EFG,Ziprasidona,Viatris Pharmaceuticals S.L.U.,Cápsula,Genérico,Comercializado,2012,32.83,1,20.0,0
+75400,ZIPRASIDONA VIATRIS 40 mg CAPSULAS DURAS EFG,Ziprasidona,Viatris Pharmaceuticals S.L.U.,Cápsula,Genérico,Comercializado,2012,98.49,0,40.0,0
+75401,ZIPRASIDONA VIATRIS 60 mg CAPSULAS DURAS EFG,Ziprasidona,Viatris Pharmaceuticals S.L.U.,Cápsula,Genérico,Comercializado,2012,98.49,1,60.0,0
+75402,ZIPRASIDONA VIATRIS 80 mg CAPSULAS DURAS EFG,Ziprasidona,Viatris Pharmaceuticals S.L.U.,Cápsula,Genérico,Comercializado,2012,131.32,1,80.0,0
+85552,ZOLKAR 100 MG COMPRIMIDOS EFG,Clozapina,Accord Healthcare S.L.U.,Comprimido,Genérico,Revocado,2021,14.17,0,100.0,1
+85553,ZOLKAR 200 MG COMPRIMIDOS,Clozapina,Accord Healthcare S.L.U.,Comprimido,Marca,Revocado,2021,14.17,0,200.0,1
+85554,ZOLKAR 25 MG COMPRIMIDOS EFG,Clozapina,Accord Healthcare S.L.U.,Comprimido,Genérico,Revocado,2021,14.17,0,25.0,1
+85555,ZOLKAR 50 MG COMPRIMIDOS,Clozapina,Accord Healthcare S.L.U.,Comprimido,Marca,Revocado,2021,14.17,0,50.0,1
+82725,ZYKALOR 10 MG COMPRIMIDOS EFG,Aripiprazol,Atika Pharma S.L.,Comprimido,Genérico,Comercializado,2017,47.18,1,10.0,0
+82726,ZYKALOR 15 MG COMPRIMIDOS EFG,Aripiprazol,Atika Pharma S.L.,Comprimido,Genérico,Comercializado,2017,70.76,1,15.0,0
+82727,ZYKALOR 5 MG COMPRIMIDOS EFG,Aripiprazol,Atika Pharma S.L.,Comprimido,Genérico,Comercializado,2017,23.59,1,5.0,0
+8479001,ZYPADHERA 210 mg POLVO Y DISOLVENTE PARA SUSPENSION INYECTABLE DE LIBERACION PROLONGADA,Olanzapina,Laboratorios Rubio S.A.,Inyectable,Marca,Comercializado,2010,24.13,0,210.0,1
+8479002,ZYPADHERA 300 mg POLVO Y DISOLVENTE PARA SUSPENSION INYECTABLE DE LIBERACION PROLONGADA,Olanzapina,Laboratorios Rubio S.A.,Inyectable,Marca,Comercializado,2010,24.13,0,300.0,3
+8479003,ZYPADHERA 405 mg POLVO Y DISOLVENTE PARA SUSPENSION INYECTABLE DE LIBERACION PROLONGADA,Olanzapina,Laboratorios Rubio S.A.,Inyectable,Marca,Comercializado,2010,24.13,0,405.0,3
+99125006,ZYPREXA VELOTAB 10 mg COMPRIMIDOS BUCODISPERSABLES,Olanzapina,Laboratorios Rubio S.A.,Bucodispersable,Marca,Comercializado,2005,105.78,1,10.0,0
+99125003,ZYPREXA VELOTAB 15 mg COMPRIMIDOS BUCODISPERSABLES,Olanzapina,Laboratorios Rubio S.A.,Bucodispersable,Marca,Comercializado,2005,79.33,1,15.0,0
+99125004,ZYPREXA VELOTAB 20 mg COMPRIMIDOS BUCODISPERSABLES,Olanzapina,Laboratorios Rubio S.A.,Bucodispersable,Marca,Comercializado,2005,105.78,1,20.0,0
+99125001,ZYPREXA VELOTAB 5 mg COMPRIMIDOS BUCODISPERSABLES,Olanzapina,Laboratorios Rubio S.A.,Bucodispersable,Marca,Comercializado,2000,26.44,1,5.0,0
+96022010,ZYPREXA 10 mg COMPRIMIDOS RECUBIERTOS,Olanzapina,Laboratorios Rubio S.A.,Comprimido,Marca,Comercializado,1997,105.78,1,10.0,0
+96022016,ZYPREXA 10 mg POLVO PARA SOLUCION INYECTABLE,Olanzapina,Laboratorios Rubio S.A.,Inyectable,Marca,Comercializado,2001,24.13,1,10.0,0
+96022012,ZYPREXA 15 mg COMPRIMIDOS RECUBIERTOS,Olanzapina,Laboratorios Rubio S.A.,Comprimido,Marca,Autorizado sin lanzar,2001,26.44,0,15.0,0
+96022014,ZYPREXA 20 mg COMPRIMIDOS RECUBIERTOS,Olanzapina,Laboratorios Rubio S.A.,Comprimido,Marca,Autorizado sin lanzar,2001,26.44,0,20.0,0
+96022002,"ZYPREXA 2,5 mg COMPRIMIDOS RECUBIERTOS",Olanzapina,Laboratorios Rubio S.A.,Comprimido,Marca,Comercializado,1992,13.22,1,2.5,0
+96022004,ZYPREXA 5 mg COMPRIMIDOS RECUBIERTOS,Olanzapina,Laboratorios Rubio S.A.,Comprimido,Marca,Comercializado,1996,26.44,1,5.0,0
+96022006,"ZYPREXA 7,5 mg COMPRIMIDOS RECUBIERTOS",Olanzapina,Laboratorios Rubio S.A.,Comprimido,Marca,Comercializado,1996,79.33,1,7.5,0

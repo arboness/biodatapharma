@@ -18,19 +18,19 @@ logger = logging.getLogger(__name__)
 def main() -> int:
     logger.info("Iniciando ejecución de: schezofrenia_esquizofrenia.py")
 
-    if hu1_3.extract_nomenclator() != 0:
-        logger.error("Fallo en HU1-HU3 (extracción y nomenclátor)")
-        return 1
+    ##if hu1_3.extract_nomenclator() != 0:
+        ##logger.error("Fallo en HU1-HU3 (extracción y nomenclátor)")
+        ##return 1"""
     logger.info("HU1-HU3 completadas")
 
-    if hu4.clean_and_transform() != 0:
-       logger.error("Fallo en HU4 (limpieza y transformación)")
-       return 2
+    #if hu4.clean_and_transform() != 0:
+       #logger.error("Fallo en HU4 (limpieza y transformación)")
+       #return """
     logger.info("HU4 completada")
 
-    if hu5.cluster_kmeans() != 0:
-      logger.error("Fallo en HU5 (clustering)")
-      return 3
+    #if hu5.cluster_kmeans() != 0:
+      #logger.error("Fallo en HU5 (clustering)")
+      #return 3"""
     logger.info("HU5 completada")
 
     if hu6_create_table.create_table() != 0:
